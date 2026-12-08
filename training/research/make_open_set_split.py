@@ -18,7 +18,9 @@
   - Healthy 永远留在 known 侧；
   - --val-split（默认 0.5）把 known/images/val 确定性拆成 calib / eval 两份，
     清单写到 known/eval_split/{calib,eval}.txt，评估时阈值与特征统计只用 calib、
-    指标只报 eval，避免"校准集当测试集"的乐观偏差。
+    指标只报 eval，避免"校准集当测试集"的乐观偏差；
+  - --eval-split test 把上报集换成原始 test 分片（审计显示 valid 与 train 近重复率
+    73.6%，val 指标系统性虚高）；calib 仍取自 known/val，unknown 池不受影响。
 
 输出结构（每组）：
   <out>/S1/
@@ -34,6 +36,7 @@
   python training\\research\\make_open_set_split.py --data-root ... --mode list --limit 20
   python training\\research\\make_open_set_split.py --data-root ... --unknown-scope val
   python training\\research\\make_open_set_split.py --data-root ... --val-split 0
+  python training\\research\\make_open_set_split.py --data-root ... --eval-split test
 """
 from __future__ import annotations
 
@@ -124,6 +127,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--unknown-scope", choices=("val", "all"), default="all",
                         help="unknown 评估集来源：all（默认）收集 train/val/test 中含留出类标签的"
                              "全部图像；val 只收集验证集中的留出类图像（旧行为）")
+    parser.add_argument("--eval-split", choices=("val", "test"), default="val",
+                        help="上报集来源：val（默认）或 test。审计显示 valid 与 train "
+                             "近重复率达 73.6%%，论文指标应改用 test 口径；"
+                             "calib 仍取自 known/val，仅上报集换成 test")
     parser.add_argument("--val-split", type=float, default=0.5,
                         help="把 known/images/val 确定性拆成 calib/eval 的比例（calib 占比），"
                              "默认 0.5；设为 0 关闭拆分")
@@ -283,7 +290,7 @@ def build_group(split_id: str, held_name: str, names: list[str],
                 train_samples: list[dict], val_samples: list[dict],
                 test_samples: list[dict], excluded: set[str], limit: int, seed: int,
                 unknown_scope: str = "all", val_split: float = 0.5,
-                unknown_mixed: str = "exclude") -> dict:
+                unknown_mixed: str = "exclude", eval_split: str = "val") -> dict:
     """计算一组 known / unknown 的样本、标签重映射与统计（不落盘）。
 
     unknown_scope="all" 时会把 train / test 中含留出类标签的图像也并入 unknown
@@ -402,6 +409,25 @@ def build_group(split_id: str, held_name: str, names: list[str],
     unknown_samples, limit_unknown = apply_limit(
         unknown_samples, lambda s: ["unknown"], limit, rng)
 
+    # ---- eval 口径：--eval-split test 时用 test 作为上报集 ----
+    # 审计（audit_dataset.py --hash phash）显示 valid 与 train 近重复率 73.6%，
+    # val 指标系统性虚高；test 与之无重叠，应作为论文上报口径。
+    # calib 仍取自 known/val：只影响阈值/均值拟合，不影响上报样本。
+    test_known: list[dict] = []
+    test_drop_held = 0
+    test_drop_excluded = 0
+    if eval_split == "test":
+        for s in test_samples:
+            if is_held(s):
+                test_drop_held += 1        # 留出类图像已归入 unknown
+                continue
+            if s["raw"] and not s["instances"]:
+                test_drop_excluded += 1
+                continue
+            s = dict(s)
+            s["out_label"] = remap(s)
+            test_known.append(s)
+
     # ---- calib / eval：确定性拆分 known/val（--val-split 0 时关闭）----
     calib: list[dict] = []
     val_eval: list[dict] = []
@@ -414,10 +440,17 @@ def build_group(split_id: str, held_name: str, names: list[str],
         calib_idx = set(order[:n_calib])
         calib = [s for i, s in enumerate(val_known) if i in calib_idx]
         val_eval = [s for i, s in enumerate(val_known) if i not in calib_idx]
-    calib_boxes = sum(len(s["out_label"]) for s in calib)
-    eval_boxes = sum(len(s["out_label"]) for s in val_eval)
     if not val_split_active:
         calib, val_eval = list(val_known), list(val_known)
+
+    # --eval-split test：上报集换成 test（calib 保持 val）
+    use_test_eval = eval_split == "test" and len(test_known) > 0
+    if use_test_eval:
+        val_eval = list(test_known)
+
+    calib_boxes = sum(len(s["out_label"]) for s in calib)
+    eval_boxes = sum(len(s["out_label"]) for s in val_eval)
+    if not val_split_active and not use_test_eval:
         calib_boxes = eval_boxes = sum(len(s["out_label"]) for s in val_known)
 
     # ---- 统计 ----
@@ -459,6 +492,7 @@ def build_group(split_id: str, held_name: str, names: list[str],
         "val_unknown": unknown_samples,
         "calib": calib,
         "val_eval": val_eval,
+        "test_eval": test_known,
         "train_counts": train_counts,
         "val_counts": val_counts,
         "unknown_boxes": unknown_boxes,
@@ -477,7 +511,12 @@ def build_group(split_id: str, held_name: str, names: list[str],
             "calib_boxes": calib_boxes,
             "eval_images": len(val_eval),
             "eval_boxes": eval_boxes,
-            "val_split_active": val_split_active,
+            "eval_from": "test" if use_test_eval else "val",
+            "test_eval_images": len(test_known),
+            "test_eval_boxes": sum(len(s["out_label"]) for s in test_known),
+            "test_drop_held_images": test_drop_held,
+            "test_drop_excluded_images": test_drop_excluded,
+            "val_split_active": val_split_active or use_test_eval,
             "train_drop_held_images": train_drop_held,
             "train_drop_excluded_images": train_drop_excluded,
             "val_drop_excluded_images": val_drop_excluded,
@@ -528,6 +567,10 @@ def write_group(group: dict, group_dir: Path, mode: str, fallback: Counter) -> N
         (group["val_known"], known / "images" / "val", known / "labels" / "val"),
         (group["val_unknown"], unknown / "images" / "val", unknown / "labels" / "val"),
     ]
+    # --eval-split test：上传集图像也要落盘，供 eval.txt / mAP 直接读取
+    if group.get("test_eval"):
+        targets.append((group["test_eval"], known / "images" / "test",
+                        known / "labels" / "test"))
     for samples, img_dir, lbl_dir in targets:
         for s in samples:
             dst_img = img_dir / s["rel"]
@@ -543,8 +586,9 @@ def write_group(group: dict, group_dir: Path, mode: str, fallback: Counter) -> N
     if group["stats"].get("val_split_active"):
         eval_split_dir = known / "eval_split"
         eval_split_dir.mkdir(parents=True, exist_ok=True)
-        for name, key in (("calib.txt", "calib"), ("eval.txt", "val_eval")):
-            lines = [(Path("known") / "images" / "val" / s["rel"]).as_posix()
+        eval_sub = "test" if group["stats"].get("eval_from") == "test" else "val"
+        for name, key, sub in (("calib.txt", "calib", "val"), ("eval.txt", "val_eval", eval_sub)):
+            lines = [(Path("known") / "images" / sub / s["rel"]).as_posix()
                      for s in group[key]]
             (eval_split_dir / name).write_text(
                 "\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
@@ -638,11 +682,17 @@ def build_report(group: dict, source_desc: dict) -> str:
         "",
     ]
     if st.get("val_split_active"):
+        eval_src = st.get("eval_from", "val")
         lines += [
             f"- --val-split={st['val_split_ratio']:.2f}：calib {st['calib_images']} 图 / "
-            f"{st['calib_boxes']} 实例；eval {st['eval_images']} 图 / {st['eval_boxes']} 实例",
-            "- 清单：`known/eval_split/calib.txt`、`known/eval_split/eval.txt`"
-            "（每行一个相对 split 根目录的图像路径，如 `known/images/val/xxx.jpg`）",
+            f"{st['calib_boxes']} 实例；eval {st['eval_images']} 图 / "
+            f"{st['eval_boxes']} 实例",
+            f"- 上报集来源：**{eval_src}**"
+            + ("（`test` 分片，规避 valid 与 train 近重复泄漏；calib 仍取自 known/val）"
+               if eval_src == "test" else "（`val` 分片，注意 valid 与 train 近重复泄漏率约 73.6%）"),
+            "- 清单：`known/eval_split/calib.txt`（指向 known/images/val）、"
+            "`known/eval_split/eval.txt`（指向 known/images/" + eval_src + "），"
+            "每行一个相对 split 根目录的图像路径",
             "- `data_known.yaml` 的 `val:` 仍指向 `known/images/val`（训练期使用），不因拆分改变",
             "- 评估协议：阈值校准、Mahalanobis 均值/协方差、原型统计只在 calib 上拟合；"
             "AUROC/AUPR/FPR@95TPR/AURC/E-AURC/coverage@risk/代价曲线/已知类 mAP 只在 eval 上计算",
@@ -732,7 +782,8 @@ def main(argv: list[str] | None = None) -> int:
     print(f"[信息] 类别 {len(names)} 个：{'、'.join(names)} ｜ 排除：{'、'.join(sorted(excluded)) or '无'}")
     print(f"[信息] train {len(train_samples)} 张 ｜ {val_split} {len(val_samples)} 张 "
           f"｜ test {len(test_samples)} 张 ｜ 选中划分：{'、'.join(selection)} ｜ mode={args.mode}")
-    print(f"[信息] unknown-scope={args.unknown_scope} ｜ val-split={args.val_split:g}")
+    print(f"[信息] unknown-scope={args.unknown_scope} ｜ val-split={args.val_split:g} ｜ "
+          f"eval-split={args.eval_split}")
 
     out_root = Path(args.out)
     out_resolved = out_root.resolve()
@@ -750,7 +801,7 @@ def main(argv: list[str] | None = None) -> int:
         group = build_group(split_id, held, names, train_samples, val_samples,
                             test_samples, excluded, args.limit, args.seed,
                             unknown_scope=args.unknown_scope, val_split=args.val_split,
-                            unknown_mixed=args.unknown_mixed)
+                            unknown_mixed=args.unknown_mixed, eval_split=args.eval_split)
         st = group["stats"]
         print(f"\n[{split_id}] 留出 {held}：known/train {st['train_images']} 张"
               f"（移除留出类 {st['train_drop_held_images']} 张）｜ "
@@ -758,8 +809,9 @@ def main(argv: list[str] | None = None) -> int:
               f"unknown/val {st['unknown_val_images']} 张 / {st['unknown_boxes']} 框"
               f"（来源：{_fmt_unknown_sources(st['unknown_sources'])}）")
         if st["val_split_active"]:
+            src = st.get("eval_from", "val")
             print(f"  [协议] calib {st['calib_images']} 图/{st['calib_boxes']} 实例 ｜ "
-                  f"eval {st['eval_images']} 图/{st['eval_boxes']} 实例")
+                  f"eval({src}) {st['eval_images']} 图/{st['eval_boxes']} 实例")
         if st["limit_triggered"]["train"] or st["limit_triggered"]["known_val"] \
                 or st["limit_triggered"]["unknown_val"]:
             print(f"  [提示] --limit={args.limit} 已触发")

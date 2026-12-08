@@ -23,6 +23,9 @@ python training\research\make_open_set_split.py --data-root training\datasets\te
 # 2) 生成划分（默认 unknown 收集留出类的 train+val+test 全部图像；val 按 5:5 拆 calib/eval）
 python training\research\make_open_set_split.py --data-root training\datasets\tea_leaf_disease --splits S1,S5
 
+# 2b) 论文上报口径：eval 换成 test 分片（valid 与 train 近重复率 73.6%，val 指标系统性虚高）
+python training\research\make_open_set_split.py --data-root training\datasets\tea_leaf_disease --splits S1,S3,S5,S6 --eval-split test
+
 # 3) 评估（自动识别 known/eval_split/，阈值只在 calib 拟合、指标只在 eval 上报）
 python training\research\open_set_eval.py --model research_out\runs\S1_s42\weights\best.pt --split-dir research_out\open_set\S1
 ```
@@ -34,6 +37,7 @@ python training\research\open_set_eval.py --model research_out\runs\S1_s42\weigh
 | `--unknown-scope` | `all` | unknown 评估集收集留出类在 train/val/test 的全部图像；设 `val` 可复现旧行为 |
 | `--unknown-mixed` | `exclude` | 同时含其他类别框的混合图整图排除（避免已知类框被改写成 unknown 而虚高召回）；设 `relabel` 复现旧行为 |
 | `--val-split` | `0.5` | known/val 按 seed 确定性拆成 calib 与 eval，两者无交集；设 `0` 关闭 |
+| `--eval-split` | `val` | 上报集来源。`test` 时 eval 清单指向 `known/images/test`（剔除留出类），calib 仍取自 val；数据集无 test 分片时自动回退 val。论文正式结果请用 `test` |
 | `--calib-list` / `--eval-list` | 自动探测 | 显式指定校准/评估清单，优先于 `known/eval_split/` |
 
 `metrics.json` 会写入 `protocol`（calib/eval/unknown 各多少图、来源是 auto/arg/fallback），便于论文附录复现。
@@ -58,6 +62,7 @@ training/research/
   make_open_set_split.py  开放集划分：6 组 LOCO + unknown 全量池 + calib/eval 拆分
   open_set_eval.py   开放集拒识评估：6 打分器、AURC/覆盖率、代价比扫描、打分器 McNemar
   aggregate_open_set.py   多次 run 的 metrics.json 聚合成 mean±std 论文表
+  plot_score_distribution.py  已知/未知分数分布对比图（论文图 2 动机图）
   README.md          本文件
 ```
 

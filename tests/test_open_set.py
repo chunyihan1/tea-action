@@ -211,6 +211,73 @@ def test_calib_eval_disjoint_and_union_equals_val(tmp_path):
     assert "calib 2 图" in report and "eval 2 图" in report
 
 
+def _make_dataset_with_test(root: Path) -> None:
+    """在 _make_dataset 基础上增加 test 分片（每类 2 张，文件名带 _test_）。"""
+    _make_dataset(root)
+    names = ["Black rot", "Healthy", "Leaf rust"]
+    img_dir = root / "test" / "images"
+    lbl_dir = root / "test" / "labels"
+    img_dir.mkdir(parents=True)
+    lbl_dir.mkdir(parents=True)
+    for cid, name in enumerate(names):
+        for k in range(2):
+            stem = f"{name.replace(' ', '_')}_test_{k}"
+            Image.new("RGB", (64, 64), color=(10, 40 * cid + 10, 200)).save(
+                img_dir / f"{stem}.png")
+            (lbl_dir / f"{stem}.txt").write_text(
+                f"{cid} 0.500000 0.500000 0.400000 0.400000\n", encoding="utf-8")
+    (root / "data.yaml").write_text(
+        "path: {}\n".format(root.as_posix())
+        + "train: train/images\nval: valid/images\ntest: test/images\n"
+        + "names:\n  0: Black rot\n  1: Healthy\n  2: Leaf rust\n",
+        encoding="utf-8",
+    )
+
+
+def test_eval_split_test_uses_test_images(tmp_path):
+    """--eval-split test：上报集换成 test 分片，calib 仍取自 val；无 test 分片时回退 val。"""
+    data_root = tmp_path / "dataset"
+    _make_dataset_with_test(data_root)
+    out = tmp_path / "open_set"
+    rc = mos.main(["--data-root", str(data_root), "--out", str(out),
+                   "--splits", "S1", "--val-split", "0.5", "--eval-split", "test"])
+    assert rc == 0
+
+    group = out / "S1"
+    calib = [x.strip() for x in (group / "known" / "eval_split" / "calib.txt")
+             .read_text(encoding="utf-8").splitlines() if x.strip()]
+    evals = [x.strip() for x in (group / "known" / "eval_split" / "eval.txt")
+             .read_text(encoding="utf-8").splitlines() if x.strip()]
+    assert calib and all(line.startswith("known/images/val/") for line in calib)
+    assert evals and all(line.startswith("known/images/test/") for line in evals)
+    # 上报集剔除留出类 Leaf rust：test 6 张中剩 4 张
+    assert len(evals) == 4
+    # 每行清单在磁盘上真实存在
+    for line in calib + evals:
+        assert (group / line).is_file()
+    # test 图像与标签已落盘
+    assert len(list((group / "known" / "images" / "test").glob("*.png"))) == 4
+    assert len(list((group / "known" / "labels" / "test").glob("*.txt"))) == 4
+    # 留出类图不入 test
+    assert not any("Leaf_rust" in name for name in
+                   (p.name for p in (group / "known" / "images" / "test").glob("*")))
+
+    report = (group / "split_report.md").read_text(encoding="utf-8")
+    assert "上报集来源：**test**" in report
+
+    # 无 test 分片的数据集：eval-split=test 自动回退 val，不报错
+    data_root2 = tmp_path / "dataset_no_test"
+    _make_dataset(data_root2)
+    out2 = tmp_path / "open_set2"
+    rc = mos.main(["--data-root", str(data_root2), "--out", str(out2),
+                   "--splits", "S1", "--val-split", "0.5", "--eval-split", "test"])
+    assert rc == 0
+    evals2 = [x.strip() for x in (out2 / "S1" / "known" / "eval_split" / "eval.txt")
+              .read_text(encoding="utf-8").splitlines() if x.strip()]
+    assert evals2 and all(line.startswith("known/images/val/") for line in evals2)
+    assert "上报集来源：**val**" in (out2 / "S1" / "split_report.md").read_text(encoding="utf-8")
+
+
 def test_unknown_only_held_class_images(tmp_path):
     """只含排除类（disease）的图不得进 unknown；混合图默认整图排除。"""
     data_root = tmp_path / "dataset"
