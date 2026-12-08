@@ -1,0 +1,10 @@
+images=50
+CPU: n=50 mean=592.10ms median=482.38ms p95=577.47ms first=6294.73ms
+CPU（去掉首帧预热，n=49）: mean=475.72ms median=480.53ms p95=575.15ms
+GPU: n=50 mean=158.68ms median=98.72ms p95=158.33ms first=3451.95ms
+GPU（去掉首帧预热，n=49）: mean=91.47ms median=94.60ms p95=152.31ms
+images=50
+CPU: n=50 mean=546.53ms median=419.11ms p95=546.02ms first=6175.08ms
+CPU（去掉首帧预热，n=49）: mean=431.66ms median=418.55ms p95=536.98ms
+GPU: n=50 mean=145.32ms median=50.56ms p95=141.04ms first=4014.90ms
+GPU（去掉首帧预热，n=49）: mean=66.35ms median=49.61ms p95=140.21ms

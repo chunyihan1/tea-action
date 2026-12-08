@@ -1,0 +1,7 @@
+path: D:/tea-action/training/datasets/tea_leaf_disease/tea_disease_dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 8
+names: ['Black rot of tea', 'Brown blight of tea', 'Leaf rust of tea', 'Red Spider infested tea leaf', 'Tea Mosquito bug infested leaf', 'Tea leaf', 'White spot of tea', 'disease']

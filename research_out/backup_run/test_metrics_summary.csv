@@ -1,0 +1,8 @@
+run,weights,arch,params_M,epochs,lr0,source,test_images,test_boxes,precision,recall,mAP50,mAP50_95,val_best_mAP50,val_best_mAP50_95,val_best_epoch,note
+backup_s_original,tea_yolo.pt,yolov8s,11.14,0,-,D:\tea-action-backup\models,1547,2146,0.928,0.991,0.985,0.723,,,,未训练基线
+backup_s_30ep_lr1e2,backup_s_30ep\weights\best.pt,yolov8s,11.14,30,0.01,训练产物,1547,2146,0.837,0.848,0.840,0.604,,,,lr0由optimizer=auto推出，灾难性遗忘
+backup_s_100ep_lr1e3,backup_s_100ep_lr1e3\weights\best.pt,yolov8s,11.14,100,0.001,训练产物,1547,2146,0.836,0.847,0.832,0.610,0.9828,0.74196,68,中途睡眠中断后从ep87 resume；仍退化
+backup_n_original,tea_yolo_upstream.pt,yolov8n,3.14,0,-,D:\tea-action-backup\models,1547,2146,0.236,0.171,0.134,0.050,,,,未训练基线，半成品权重
+backup_n_30ep_lr1e2,backup_n_30ep\weights\best.pt,yolov8n,3.14,30,0.01,训练产物,1547,2146,0.958,0.979,0.981,0.696,,,,
+backup_n_100ep_lr1e3,backup_n_100ep_lr1e3\weights\best.pt,yolov8n,3.14,100,0.001,训练产物,1547,2146,0.966,0.988,0.984,0.712,0.97286,0.69107,95,推荐部署权重；val 0.9729 < test 0.984
+project_s_original,data\models\tea_yolo.pt,yolov8s,11.14,0,-,D:\tea-action\data\models,1547,2146,0.837,0.841,0.831,0.624,,,,项目当前发布权重

@@ -1,0 +1,13 @@
+{
+  "pairs": 0,
+  "valid_images_matched": 0,
+  "leak_rate": 0.0,
+  "mean_min_distance": 0.0,
+  "top_pairs": [],
+  "train_images": 9591,
+  "ext_images": 5180,
+  "threshold": 8,
+  "hash": "phash",
+  "train_root": "D:\\tea-action\\training\\datasets\\tea_leaf_disease\\tea_disease_dataset",
+  "ext_root": "D:\\tea-action\\data\\external\\tea_leaf_mendeley"
+}
