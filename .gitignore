@@ -49,9 +49,13 @@ bat_run.txt
 *_out.txt
 
 # ---------------------------------------------------------------- 科研产物体积控制
-# 只提交"指标与表格"，不提交权重复本、曲线图堆栈、hardlink 图片目录。
-# 重新生成方式见 docs/TRAINING.md。
-research_out/runs_figshare/
+# 不提交权重复本、曲线图堆栈、hardlink 图片目录；但保留 results.csv / args.yaml，
+# 这样接手训练的人可以直接把训练记录推回仓库（见 docs/训练交接任务单.md）。
+research_out/runs_figshare/**/weights/
+research_out/runs_figshare/**/*.png
+research_out/runs_figshare/**/*.jpg
+research_out/runs_figshare/**/*.pt
+research_out/runs_figshare/**/*.cache
 research_out/open_set_figshare/
 research_out/open_set/
 research_out/logs/
