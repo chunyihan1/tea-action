@@ -1,0 +1,5 @@
+﻿policy,tau,frames,known_frames,unknown_frames,sprays,wrong_sprays,correct_sprays,referrals,known_referrals,accepted_unknown_frames,false_hold_known,cooldown_suppressed,review_cost,review_minutes,wrong_spray_cost,expected_cost,wrong_sprays_per_1000_frames,wrong_sprays_per_1000_unknown,spray_rate_known
+closed_set,0.741169,7635,879,6756,21,18,3,0,0,18,0,3029,0.0,0.0,76.0,76.0,2.36,2.66,0.0034
+reject_hold,0.741169,7635,879,6756,10,7,3,5256,78,7,0,456,0.0,10512.0,29.0,29.0,0.92,1.04,0.0034
+reject_review,0.741169,7635,879,6756,10,7,3,5256,78,7,6,491,5256.0,10512.0,29.0,5285.0,0.92,1.04,0.0034
+oracle,0.741169,7635,879,6756,3,0,3,5409,0,0,0,385,0.0,0.0,0,0.0,0.0,0.0,0.0034

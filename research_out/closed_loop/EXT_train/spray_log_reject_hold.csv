@@ -1,0 +1,6 @@
+﻿frame,image,pred_class,action,cost,wrong,frame_unknown
+1,k0_20211226_101742_jpg_rf_4e1e4b319875d029fc4664db191ef4ec_5fe227.jpg,Algal Leaf Spot,unknown,0.0,False,False
+544,k3_20220101_092005_jpg_rf_1fe8eaaa381adb57a98379d4d50775c5_a0d6fe.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+1081,u0_20220101_114942_jpg_rf_92d32b4fac4d5311c237bc6e2fdc7a59_836fe7.jpg,Brown blight,fungicide,4.0,True,True
+1450,u1_20211225_231033_jpg_rf_5732375a8fb9645f9eaff2df64e285ac_218a40.jpg,Brown blight,fungicide,4.0,True,True
+1918,u1_image_0_1072_jpg_rf_7e91324ec9c7ce0617d4e7a2b1b4bd92_5046ef.jpg,Brown blight,fungicide,4.0,True,True

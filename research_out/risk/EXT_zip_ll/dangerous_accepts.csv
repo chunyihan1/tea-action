@@ -1,0 +1,5 @@
+﻿image,pred_class,pred_action,cost,conf,score
+u1_20211225_232331_jpg_rf_c0ea9f8f4e60f697d1e9890ffd1a2576_6191c8.jpg,Red Spider,acaricide,5.0,0.4872,0.770409
+u1_image_0_1105_jpg_rf_2ab38b3ed48493a9ffd3a4086abb9ec6_684735.jpg,Red Spider,acaricide,5.0,0.5826,0.768521
+u0_image_0_1220_jpg_rf_7b7dd47c9a069cf8ebc468902d16a0d6_af0dad.jpg,Red Spider,acaricide,5.0,0.2882,0.755733
+u1_20211227_155821_jpg_rf_f348d578e93604cc618e7f12c7597a95_df9f80.jpg,Red Spider,acaricide,5.0,0.2725,0.699558

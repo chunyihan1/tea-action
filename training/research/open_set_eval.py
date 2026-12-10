@@ -70,8 +70,13 @@ import matplotlib.pyplot as plt  # noqa: E402
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
-SCORERS = ("msp", "entropy", "energy", "mahalanobis", "proto", "fusion")
-FEATURE_SCORERS = ("mahalanobis", "proto")
+SCORERS = ("msp", "entropy", "energy", "mahalanobis", "proto", "fusion",
+           "openmax", "knn")
+FEATURE_SCORERS = ("mahalanobis", "proto", "knn")
+# OpenMax / kNN-OOD：开放集文献中最常用的两个"后处理 SOTA"基线。
+# 二者都只在 calib 已知类上拟合，不参与训练，因此可与本项目的打分器公平对比。
+OPENMAX_TAIL = 3      # 每个样本修正 top-k 个类（论文默认 1，检测任务中 3 更稳）
+KNN_K = 5             # kNN 近邻数
 # fusion 只用方向正确、判别力已验证的打分器。
 # proto（Detect 输入特征的原型余弦距离）在实测中 AUROC≈0.50（等同随机），
 # 若混入融合会引入噪声并让权重拟合不稳定，故默认剔除，仅作为单独指标输出。
@@ -105,6 +110,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--eval-list", default=None,
                         help="指标上报图像清单（每行一个相对 --split-dir 的路径）；"
                              "未给且存在 <split-dir>/known/eval_split/ 时自动启用")
+    parser.add_argument("--unknown-list", default=None,
+                        help="未知类图像清单（每行一个路径，绝对或相对 --split-dir）；"
+                             "用于把 unknown 池拆成风险校准集 / 评估集，"
+                             "配合 make_unknown_calib_split.py 使用")
     parser.add_argument("--out", default=None, help="输出目录，默认 <split-dir>/eval")
     return parser.parse_args(argv)
 
@@ -687,6 +696,9 @@ def box_unknown_scores(bundle: dict, batch_idx: int, box, orig_shape
             "energy": energy,                    # free energy：越大越未知（勿再取负）
             "energy_raw": energy,
             "feature": feat[:, gy, gx].astype(np.float64),
+            # 原始分类概率与 logits：供 OpenMax（EVT 校准）与 kNN-OOD 使用
+            "probs": probs.astype(np.float64),
+            "logits": np.asarray(vector, dtype=np.float64),
             "anchor_iou": float(ious[k]),
         }
     except Exception:  # noqa: BLE001 - 单框失败不应中断整轮评估
@@ -707,11 +719,15 @@ def _make_item(image: Path, source: str, pred: dict, gt_cls: int,
         "box": tuple(float(v) for v in pred["box"]),
         "anchor_iou": float("nan"),
         "feature": None,
+        "probs": None,
+        "logits": None,
         "scores": {},
     }
     if scored:
         item["anchor_iou"] = scored["anchor_iou"]
         item["feature"] = scored["feature"]
+        item["probs"] = scored.get("probs")
+        item["logits"] = scored.get("logits")
         item["scores"] = {
             "msp": 1.0 - scored["msp"],          # MSP 取反：越大越未知
             "entropy": scored["entropy"],
@@ -725,16 +741,23 @@ def _make_item(image: Path, source: str, pred: dict, gt_cls: int,
 
 def _predict_stream(model, images: list[Path], args: argparse.Namespace,
                     capture: DetectCapture):
-    """逐张产出 (下标, Results, 捕获 bundle, 批内下标)；capture 关闭时后两项为 None/-1。"""
-    stream = model.predict(
-        source=[str(p) for p in images],
-        conf=args.conf,
-        imgsz=args.imgsz,
-        device=_device(args.device),
-        verbose=False,
-        stream=True,
-    )
-    for i, result in enumerate(stream):
+    """逐张产出 (下标, Results, 捕获 bundle, 批内下标)；capture 关闭时后两项为 None/-1。
+
+    这里刻意**一张一张**调用 ``predict``，而不是传 list 给 Ultralytics：
+    在部分版本/驱动组合下，长 list 会一次性申请与图片数成正比的显存
+    （1800+ 张约 8.5GB），8GB 显卡直接 OOM。单图调用的额外开销很小，
+    但显存稳定在 batch=1 的水平。
+    """
+    for i, path in enumerate(images):
+        results = model.predict(
+            source=str(path),
+            conf=args.conf,
+            imgsz=args.imgsz,
+            device=_device(args.device),
+            verbose=False,
+            stream=False,
+        )
+        result = results[0]
         bundle, index = capture.consume()
         yield i, result, bundle, index
         if (i + 1) % 200 == 0:
@@ -795,14 +818,18 @@ def match_unknown(preds: list[dict], gts: list[dict], iou_thr: float = IOU_MATCH
 
 def infer_unknown(model, images: list[Path], labels: list[Path],
                   model_names: dict[int, str], capture: DetectCapture,
-                  args: argparse.Namespace) -> dict:
-    """未知验证集：统计 GT 总数、被检测出的未知框（任意类别）及其分数。"""
+                  args: argparse.Namespace, n_unknown_classes: int = 1) -> dict:
+    """未知验证集：统计 GT 总数、被检测出的未知框（任意类别）及其分数。
+
+    ``n_unknown_classes`` 必须等于 data_unknown.yaml 的类别数；若写死 1，
+    第二个未知类的 GT 会因 class id 越界被 read_gt 丢掉，unknown GT 数偏低。
+    """
     items: list[dict] = []
     n_gt = 0
     failed_boxes = 0
     for i, result, bundle, b in _predict_stream(model, images, args, capture):
         h, w = result.orig_shape[:2]
-        gts = read_gt(labels[i], w, h, 1)
+        gts = read_gt(labels[i], w, h, max(1, int(n_unknown_classes)))
         n_gt += len(gts)
         preds = get_preds(result)
         for pred in preds:
@@ -924,6 +951,125 @@ def apply_fusion(items: list[dict], fusion: dict) -> None:
         vector = np.asarray([item["scores"][k] for k in inputs], dtype=np.float64)
         z = float(((vector - fusion["mean"]) / fusion["std"]) @ fusion["w"] + fusion["b"])
         item["scores"]["fusion"] = 1.0 / (1.0 + math.exp(-max(-30.0, min(30.0, z))))
+
+
+# ============================================================
+# SOTA 后处理基线：OpenMax（EVT）与 kNN-OOD（特征近邻）
+# ============================================================
+def fit_openmax(items: list[dict], min_samples: int = 8) -> tuple[dict | None, str]:
+    """按预测类拟合 MAV 与 Weibull 尾分布（Bendale & Boult, 2016）。
+
+    YOLO 检测头是多标签 sigmoid，而 OpenMax 原假设 softmax；这里对 logits 直接做
+    softmax 归一化后使用，属于任务适配，论文方法节必须写明这一点。
+    只在 calib 已知类上拟合，不参与训练，因此与本书其余打分器口径一致。
+    """
+    try:
+        from scipy.stats import weibull_min
+    except Exception:  # noqa: BLE001
+        return None, "scipy 不可用，无法拟合 Weibull 尾分布"
+
+    groups: dict[int, list[np.ndarray]] = {}
+    for it in items:
+        logits = it.get("logits")
+        if logits is None:
+            continue
+        groups.setdefault(int(np.argmax(logits)), []).append(logits)
+    if len(groups) < 2:
+        return None, "可用预测类别不足 2 个，无法拟合 OpenMax"
+
+    mav: dict[int, np.ndarray] = {}
+    tail: dict[int, tuple] = {}
+    for cls, rows in groups.items():
+        if len(rows) < min_samples:
+            continue
+        matrix = np.asarray(rows, dtype=np.float64)
+        mav[cls] = matrix.mean(axis=0)
+        excess = matrix[:, cls] - mav[cls][cls]
+        excess = excess[excess > 0]
+        if excess.size < 10:
+            continue
+        try:
+            shape, loc, scale = weibull_min.fit(excess, floc=0)
+            tail[cls] = (float(shape), float(loc), float(scale))
+        except Exception:  # noqa: BLE001 - 单类拟合失败只影响该类修正
+            continue
+    if not mav:
+        return None, "OpenMax 拟合失败（各类样本不足）"
+    return {"mav": mav, "tail": tail, "n_classes": len(mav)}, ""
+
+
+def add_openmax_scores(items: list[dict], model: dict) -> None:
+    """写入 openmax 未知度（1 - 修正后最大概率，越大越未知）。"""
+    from scipy.stats import weibull_min
+
+    mav, tail = model["mav"], model["tail"]
+    for it in items:
+        logits = it.get("logits")
+        if logits is None:
+            continue
+        cls = int(np.argmax(logits))
+        if cls not in mav:
+            continue
+        delta = logits - mav[cls]
+        adjusted = logits.astype(np.float64).copy()
+        unknown_mass = 0.0
+        for j in np.argsort(delta)[-OPENMAX_TAIL:]:
+            j = int(j)
+            if delta[j] <= 0 or j not in tail:
+                continue
+            shape, loc, scale = tail[j]
+            alpha = 1.0 - float(weibull_min.cdf(delta[j], shape, loc, scale))
+            alpha = min(max(alpha, 0.0), 1.0)
+            unknown_mass += (1.0 - alpha) * max(float(logits[j]), 0.0)
+            adjusted[j] = alpha * float(logits[j])
+        z = np.append(adjusted, unknown_mass)
+        z -= z.max()
+        p = np.exp(z)
+        total = float(p.sum())
+        it["scores"]["openmax"] = float(1.0 - (p.max() / total if total > 0 else 1.0))
+
+
+def fit_knn(items: list[dict], k: int = KNN_K) -> tuple[dict | None, str]:
+    """用 calib 已知类特征建库（L2 归一化后的余弦近邻）。"""
+    feats = [it["feature"] for it in items if it["feature"] is not None]
+    if len(feats) < k + 1:
+        return None, "calib 特征不足，无法建立 kNN 库"
+    matrix = np.asarray(feats, dtype=np.float64)
+    matrix /= (np.linalg.norm(matrix, axis=1, keepdims=True) + EPS)
+    return {"matrix": matrix, "k": int(k)}, ""
+
+
+def add_knn_scores(items: list[dict], model: dict,
+                   leave_self_out: bool = False, chunk: int = 512) -> None:
+    """写入 knn 未知度（1 - 前 k 个近邻平均余弦相似度，越大越未知）。
+
+    leave_self_out=True 用于给 calib 自身打分：库与查询是同一批特征，
+    不排除自身会得到相似度 1、把 calib 分数整体压低，导致 τ 偏小、误拒率虚高。
+    """
+    rows, positions = [], []
+    for i, it in enumerate(items):
+        if it["feature"] is not None:
+            rows.append(it["feature"])
+            positions.append(i)
+    if not rows:
+        return
+    matrix = np.asarray(rows, dtype=np.float64)
+    matrix /= (np.linalg.norm(matrix, axis=1, keepdims=True) + EPS)
+    bank = model["matrix"]
+    k = model["k"]
+    for start in range(0, matrix.shape[0], chunk):
+        block = matrix[start:start + chunk]
+        sim = block @ bank.T
+        if leave_self_out:
+            for r in range(block.shape[0]):
+                idx = start + r
+                if idx < sim.shape[1]:
+                    sim[r, idx] = -np.inf
+        kth = min(k, sim.shape[1])
+        part = np.partition(sim, -kth, axis=1)[:, -kth:]
+        scores = 1.0 - part.mean(axis=1)
+        for r, value in enumerate(scores):
+            items[positions[start + r]]["scores"]["knn"] = float(value)
 
 
 # ============================================================
@@ -1662,6 +1808,33 @@ def protocol_block(protocol: dict | None, known_images: int,
     }
 
 
+def filter_unknown_by_list(data: dict, list_path: Path, split_dir: Path) -> dict:
+    """按清单过滤 unknown 图像，用于把未知池拆成 calib / eval 两部分。
+
+    清单行可以是绝对路径，也可以是相对 ``split_dir`` 的路径；为了容忍手工
+    编辑，同时按文件名兜底匹配。返回新的 data 字典，不修改入参。
+    """
+    keys, total = read_image_list(list_path, split_dir)
+    if not keys:
+        raise ValueError(f"unknown 清单为空：{list_path}")
+    wanted = set(keys)
+    wanted_names = {Path(key).name for key in keys}
+    images, labels = [], []
+    for image, label in zip(data["unknown_images"], data["unknown_labels"]):
+        if _path_key(image) in wanted or Path(image).name in wanted_names:
+            images.append(image)
+            labels.append(label)
+    if not images:
+        raise ValueError(
+            f"清单与 unknown 图像没有交集：{list_path}；"
+            "请确认清单写的是 unknown/val/images 下的图片")
+    result = dict(data)
+    result["unknown_images"] = images
+    result["unknown_labels"] = labels
+    result["unknown_list_entries"] = total
+    return result
+
+
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     if not 0.0 <= args.calib_ratio <= 1.0:
@@ -1700,6 +1873,15 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[错误] 读取划分失败：{e}")
         print("       请确认目录中有 data_known.yaml / data_unknown.yaml，且 val 下有图片。")
         return 1
+
+    if args.unknown_list:
+        try:
+            data = filter_unknown_by_list(data, Path(args.unknown_list), split_dir)
+        except (FileNotFoundError, ValueError) as e:
+            print(f"[错误] 读取 unknown 清单失败：{e}")
+            return 1
+        print(f"[协议] unknown 清单过滤后：{len(data['unknown_images'])} 张"
+              f"（清单条目 {data.get('unknown_list_entries', 0)}）")
 
     known_names = [canon(n) for n in data["known_names"]]
     out_dir = Path(args.out) if args.out else split_dir / "eval"
@@ -1782,7 +1964,8 @@ def main(argv: list[str] | None = None) -> int:
         capture.armed = capture.status == "ok"
         print("[推理] unknown/val ……")
         unknown = infer_unknown(yolo, data["unknown_images"], data["unknown_labels"],
-                                model_names, capture, args)
+                                model_names, capture, args,
+                                n_unknown_classes=len(data["unknown_names"]))
     except Exception as e:  # noqa: BLE001 - 推理失败给出明确原因而不是堆栈
         capture.detach()
         print(f"[错误] 推理失败：{e}")
@@ -1829,13 +2012,33 @@ def main(argv: list[str] | None = None) -> int:
     # ---- 特征分布（Mahalanobis / Prototype）：只在 calib 上拟合 ----
     stats, stats_reason = fit_feature_stats(calib_items, len(known_names))
     if stats is None:
-        for name in FEATURE_SCORERS:
+        for name in ("mahalanobis", "proto"):
             unavailable.setdefault(name, stats_reason)
     else:
         add_feature_scores(calib_items, stats)
         if eval_items is not calib_items:
             add_feature_scores(eval_items, stats)
         add_feature_scores(unknown_items, stats)
+
+    # ---- SOTA 后处理基线：OpenMax（logits + EVT）与 kNN-OOD（calib 特征近邻）----
+    # 两者都只用 calib 已知框拟合，参数不跨集泄漏；kNN 给 calib 自身打分时排除自身。
+    openmax, openmax_reason = fit_openmax(calib_items)
+    if openmax is None:
+        unavailable.setdefault("openmax", openmax_reason)
+    else:
+        add_openmax_scores(calib_items, openmax)
+        if eval_items is not calib_items:
+            add_openmax_scores(eval_items, openmax)
+        add_openmax_scores(unknown_items, openmax)
+
+    knn, knn_reason = fit_knn(calib_items)
+    if knn is None:
+        unavailable.setdefault("knn", knn_reason)
+    else:
+        add_knn_scores(calib_items, knn, leave_self_out=True)
+        if eval_items is not calib_items:
+            add_knn_scores(eval_items, knn)
+        add_knn_scores(unknown_items, knn)
 
     # ---- 融合分数：权重在 calib + unknown 上拟合 ----
     if all(name not in unavailable for name in FUSION_INPUTS):

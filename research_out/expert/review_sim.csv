@@ -1,0 +1,401 @@
+﻿review_id,image,pred_class,score,conf,reviewer,seconds,notes,label
+R0001,IMG_1701_JPG_jpg.rf.62801f7bdf944c44948a86a60fe902c1.jpg,White spot,0.961259,0.8662,expert_1,87.2,,known
+R0001,IMG_1701_JPG_jpg.rf.62801f7bdf944c44948a86a60fe902c1.jpg,White spot,0.961259,0.8662,expert_2,68.9,,unknown
+R0002,IMG_2514_JPG_jpg.rf.1b988951aada57bcbe98b32b903f1c2e.jpg,Tea Mosquito bug,0.950561,0.8963,expert_1,62.6,,uncertain
+R0002,IMG_2514_JPG_jpg.rf.1b988951aada57bcbe98b32b903f1c2e.jpg,Tea Mosquito bug,0.950561,0.8963,expert_2,60.4,,known
+R0003,IMG_1605_JPG_jpg.rf.f5756c0fb80229f9f1744e31d14cdf63.jpg,White spot,0.951671,0.7449,expert_1,86.3,,unknown
+R0003,IMG_1605_JPG_jpg.rf.f5756c0fb80229f9f1744e31d14cdf63.jpg,White spot,0.951671,0.7449,expert_2,86.6,,unknown
+R0004,IMG_0821_JPG_jpg.rf.083df85653ca7b68112eda16a7d805ea.jpg,Red Spider,1.0,0.7438,expert_1,24.0,,unknown
+R0004,IMG_0821_JPG_jpg.rf.083df85653ca7b68112eda16a7d805ea.jpg,Red Spider,1.0,0.7438,expert_2,28.7,,unknown
+R0005,IMG_2040_JPG_jpg.rf.7a1511eccaf77f585206b3891979c447.jpg,Red Spider,0.99999,0.5604,expert_1,31.2,,unknown
+R0005,IMG_2040_JPG_jpg.rf.7a1511eccaf77f585206b3891979c447.jpg,Red Spider,0.99999,0.5604,expert_2,29.0,,unknown
+R0006,IMG_1953_JPG_jpg.rf.991e1b20325a4aa6c61c7fbe54be1113.jpg,Tea Mosquito bug,0.996771,0.2559,expert_1,88.5,,unknown
+R0006,IMG_1953_JPG_jpg.rf.991e1b20325a4aa6c61c7fbe54be1113.jpg,Tea Mosquito bug,0.996771,0.2559,expert_2,32.7,,unknown
+R0007,IMG_2429_JPG_jpg.rf.53e4379fbe9ba25147028e4b3df44e6b.jpg,White spot,0.941847,0.748,expert_1,33.1,,known
+R0007,IMG_2429_JPG_jpg.rf.53e4379fbe9ba25147028e4b3df44e6b.jpg,White spot,0.941847,0.748,expert_2,40.7,,known
+R0008,IMG_1645_JPG_jpg.rf.bfbe72b65c6312a02ecf1286de217e11.jpg,White spot,0.999384,0.5495,expert_1,56.6,,unknown
+R0008,IMG_1645_JPG_jpg.rf.bfbe72b65c6312a02ecf1286de217e11.jpg,White spot,0.999384,0.5495,expert_2,79.9,,unknown
+R0009,IMG_0207_JPG_jpg.rf.b30605e2f8b00ae6f51413ddd1df7e46.jpg,Red Spider,0.956986,0.8172,expert_1,85.3,,known
+R0009,IMG_0207_JPG_jpg.rf.b30605e2f8b00ae6f51413ddd1df7e46.jpg,Red Spider,0.956986,0.8172,expert_2,26.6,,known
+R0010,IMG_1821_JPG_jpg.rf.cb3cb361312cf120406d5974a55f91dc.jpg,Tea Mosquito bug,0.969283,0.7206,expert_1,75.1,,unknown
+R0010,IMG_1821_JPG_jpg.rf.cb3cb361312cf120406d5974a55f91dc.jpg,Tea Mosquito bug,0.969283,0.7206,expert_2,43.2,,unknown
+R0011,IMG_2001_JPG_jpg.rf.a6a5bc08241533c9c516512cb63acb79.jpg,White spot,0.999211,0.853,expert_1,69.1,,unknown
+R0011,IMG_2001_JPG_jpg.rf.a6a5bc08241533c9c516512cb63acb79.jpg,White spot,0.999211,0.853,expert_2,79.4,,unknown
+R0012,IMG_1721_JPG_jpg.rf.94e0002d5809b13596501f8f22a2c308.jpg,White spot,0.978351,0.4694,expert_1,23.5,,unknown
+R0012,IMG_1721_JPG_jpg.rf.94e0002d5809b13596501f8f22a2c308.jpg,White spot,0.978351,0.4694,expert_2,45.8,,unknown
+R0013,IMG_1646_JPG_jpg.rf.6bb64c0437b1593df1f52487c27e69cd.jpg,White spot,0.986411,0.6539,expert_1,62.3,,unknown
+R0013,IMG_1646_JPG_jpg.rf.6bb64c0437b1593df1f52487c27e69cd.jpg,White spot,0.986411,0.6539,expert_2,58.6,,unknown
+R0014,IMG_2814_JPG_jpg.rf.00ca2f3f245b026070ebef0a6b8792a3.jpg,White spot,0.975719,0.8821,expert_1,54.6,,unknown
+R0014,IMG_2814_JPG_jpg.rf.00ca2f3f245b026070ebef0a6b8792a3.jpg,White spot,0.975719,0.8821,expert_2,86.9,,unknown
+R0015,IMG_2431_JPG_jpg.rf.47f1a0d213ff242f8c349789cdb5477f.jpg,White spot,0.961004,0.724,expert_1,22.9,,unknown
+R0015,IMG_2431_JPG_jpg.rf.47f1a0d213ff242f8c349789cdb5477f.jpg,White spot,0.961004,0.724,expert_2,62.1,,unknown
+R0016,IMG_2412_JPG_jpg.rf.7ed6a682d9bf0bc63e9d133abef191d1.jpg,Tea Mosquito bug,0.999248,0.5028,expert_1,65.1,,known
+R0016,IMG_2412_JPG_jpg.rf.7ed6a682d9bf0bc63e9d133abef191d1.jpg,Tea Mosquito bug,0.999248,0.5028,expert_2,71.2,,unknown
+R0017,IMG_1914_JPG_jpg.rf.859724ef84f577abc97871743feeee41.jpg,Red Spider,0.999951,0.7643,expert_1,41.5,,unknown
+R0017,IMG_1914_JPG_jpg.rf.859724ef84f577abc97871743feeee41.jpg,Red Spider,0.999951,0.7643,expert_2,49.7,,unknown
+R0018,IMG_1622_JPG_jpg.rf.73adfd808d90593233074abb460cf5ab.jpg,Black rot,1.0,0.6643,expert_1,30.3,,unknown
+R0018,IMG_1622_JPG_jpg.rf.73adfd808d90593233074abb460cf5ab.jpg,Black rot,1.0,0.6643,expert_2,75.4,,unknown
+R0019,IMG_1850_JPG_jpg.rf.7f5fa4e1a078ecbb5ff55178c57f8cea.jpg,White spot,0.993208,0.8186,expert_1,28.8,,unknown
+R0019,IMG_1850_JPG_jpg.rf.7f5fa4e1a078ecbb5ff55178c57f8cea.jpg,White spot,0.993208,0.8186,expert_2,28.3,,uncertain
+R0020,IMG_1965_JPG_jpg.rf.943322be1a25b87501f0f486ea60e26e.jpg,Tea Mosquito bug,0.975698,0.5936,expert_1,38.1,,unknown
+R0020,IMG_1965_JPG_jpg.rf.943322be1a25b87501f0f486ea60e26e.jpg,Tea Mosquito bug,0.975698,0.5936,expert_2,51.9,,unknown
+R0021,IMG_1696_JPG_jpg.rf.b45741b4ec47007fa7481ab1138c3918.jpg,White spot,0.999875,0.3606,expert_1,86.5,,unknown
+R0021,IMG_1696_JPG_jpg.rf.b45741b4ec47007fa7481ab1138c3918.jpg,White spot,0.999875,0.3606,expert_2,26.5,,known
+R0022,IMG_1728_JPG_jpg.rf.d3da9f2ec6f53d0efeb0efe824a4bb48.jpg,White spot,0.992098,0.4884,expert_1,85.6,,unknown
+R0022,IMG_1728_JPG_jpg.rf.d3da9f2ec6f53d0efeb0efe824a4bb48.jpg,White spot,0.992098,0.4884,expert_2,68.0,,unknown
+R0023,IMG_1606_JPG_jpg.rf.21d4115f03427a3e992b5a3c9eb56eb2.jpg,White spot,0.969691,0.8123,expert_1,38.2,,unknown
+R0023,IMG_1606_JPG_jpg.rf.21d4115f03427a3e992b5a3c9eb56eb2.jpg,White spot,0.969691,0.8123,expert_2,83.9,,unknown
+R0024,IMG_1748_JPG_jpg.rf.d7c16c78f44868bfbaa0e59d5e8c6f43.jpg,White spot,0.956814,0.8366,expert_1,44.3,,unknown
+R0024,IMG_1748_JPG_jpg.rf.d7c16c78f44868bfbaa0e59d5e8c6f43.jpg,White spot,0.956814,0.8366,expert_2,32.4,,unknown
+R0025,IMG_1675_JPG_jpg.rf.322a515140771c22b4b02ae0cb0ebee6.jpg,White spot,0.99818,0.283,expert_1,69.4,,unknown
+R0025,IMG_1675_JPG_jpg.rf.322a515140771c22b4b02ae0cb0ebee6.jpg,White spot,0.99818,0.283,expert_2,66.9,,unknown
+R0026,IMG_1979_JPG_jpg.rf.bb230fe01e84639a325a86bbade190e7.jpg,Red Spider,0.99982,0.7088,expert_1,35.5,,unknown
+R0026,IMG_1979_JPG_jpg.rf.bb230fe01e84639a325a86bbade190e7.jpg,Red Spider,0.99982,0.7088,expert_2,35.2,,unknown
+R0027,IMG_1620_JPG_jpg.rf.008ba9309dd960a941eade602daebd85.jpg,Brown blight,1.0,0.3131,expert_1,89.3,,unknown
+R0027,IMG_1620_JPG_jpg.rf.008ba9309dd960a941eade602daebd85.jpg,Brown blight,1.0,0.3131,expert_2,52.1,,unknown
+R0028,IMG_1662_JPG_jpg.rf.8df224519590dcc2789948115732c085.jpg,White spot,0.99836,0.2557,expert_1,21.7,,known
+R0028,IMG_1662_JPG_jpg.rf.8df224519590dcc2789948115732c085.jpg,White spot,0.99836,0.2557,expert_2,79.3,,unknown
+R0029,IMG_1770_JPG_jpg.rf.c4cc1b135b0e6a1beca472b4c529026a.jpg,Brown blight,0.999554,0.5549,expert_1,55.3,,unknown
+R0029,IMG_1770_JPG_jpg.rf.c4cc1b135b0e6a1beca472b4c529026a.jpg,Brown blight,0.999554,0.5549,expert_2,27.8,,unknown
+R0030,IMG_2008_JPG_jpg.rf.05a9b4d49e87fe812f078e1733f8e920.jpg,White spot,0.998343,0.8649,expert_1,35.4,,unknown
+R0030,IMG_2008_JPG_jpg.rf.05a9b4d49e87fe812f078e1733f8e920.jpg,White spot,0.998343,0.8649,expert_2,47.4,,unknown
+R0031,IMG_1628_JPG_jpg.rf.daa4197294cbd9c92391ba8d25406dc9.jpg,Black rot,1.0,0.3569,expert_1,27.6,,unknown
+R0031,IMG_1628_JPG_jpg.rf.daa4197294cbd9c92391ba8d25406dc9.jpg,Black rot,1.0,0.3569,expert_2,59.6,,unknown
+R0032,IMG_2760_JPG_jpg.rf.93411b9b9aa996a18eeddf95c5550ade.jpg,White spot,0.984679,0.8466,expert_1,46.4,,unknown
+R0032,IMG_2760_JPG_jpg.rf.93411b9b9aa996a18eeddf95c5550ade.jpg,White spot,0.984679,0.8466,expert_2,33.1,,unknown
+R0033,IMG_1827_JPG_jpg.rf.c19d4a48b0dc6cb1d1ca4e0c1ea2cf46.jpg,White spot,0.811919,0.844,expert_1,41.9,,unknown
+R0033,IMG_1827_JPG_jpg.rf.c19d4a48b0dc6cb1d1ca4e0c1ea2cf46.jpg,White spot,0.811919,0.844,expert_2,57.9,,unknown
+R0034,IMG_1962_JPG_jpg.rf.f208c07b62416c6ec133c6be449770ed.jpg,Tea Mosquito bug,0.972317,0.7921,expert_1,37.0,,unknown
+R0034,IMG_1962_JPG_jpg.rf.f208c07b62416c6ec133c6be449770ed.jpg,Tea Mosquito bug,0.972317,0.7921,expert_2,26.4,,unknown
+R0035,IMG_2809_JPG_jpg.rf.06df548246824305f2587c609d8626c9.jpg,White spot,0.984527,0.8509,expert_1,85.5,,unknown
+R0035,IMG_2809_JPG_jpg.rf.06df548246824305f2587c609d8626c9.jpg,White spot,0.984527,0.8509,expert_2,75.6,,unknown
+R0036,IMG_2430_JPG_jpg.rf.f1c81e60cf338d2fd9f5c4cfcfb66935.jpg,White spot,0.941428,0.729,expert_1,43.8,,unknown
+R0036,IMG_2430_JPG_jpg.rf.f1c81e60cf338d2fd9f5c4cfcfb66935.jpg,White spot,0.941428,0.729,expert_2,20.7,,unknown
+R0037,IMG_1811_JPG_jpg.rf.5c324b7cd9829bfa2e7dfa39233e8c44.jpg,Healthy,0.99959,0.2976,expert_1,87.9,,unknown
+R0037,IMG_1811_JPG_jpg.rf.5c324b7cd9829bfa2e7dfa39233e8c44.jpg,Healthy,0.99959,0.2976,expert_2,59.9,,unknown
+R0038,IMG_1905_JPG_jpg.rf.480ab00e133b1f872726323237fffc6c.jpg,Red Spider,0.917182,0.7153,expert_1,70.6,,unknown
+R0038,IMG_1905_JPG_jpg.rf.480ab00e133b1f872726323237fffc6c.jpg,Red Spider,0.917182,0.7153,expert_2,41.6,,unknown
+R0039,IMG_1773_JPG_jpg.rf.5c68d98624c0a8497b08a93c93d640b0.jpg,Brown blight,0.999382,0.3804,expert_1,72.3,,unknown
+R0039,IMG_1773_JPG_jpg.rf.5c68d98624c0a8497b08a93c93d640b0.jpg,Brown blight,0.999382,0.3804,expert_2,58.4,,unknown
+R0040,IMG_2821_JPG_jpg.rf.1a2fe120f790dac2b8e9498dbb8524c8.jpg,White spot,0.969611,0.8729,expert_1,50.4,,unknown
+R0040,IMG_2821_JPG_jpg.rf.1a2fe120f790dac2b8e9498dbb8524c8.jpg,White spot,0.969611,0.8729,expert_2,24.9,,unknown
+R0041,IMG_1618_JPG_jpg.rf.210ab64420ed707f582398cded281efb.jpg,Red Spider,0.999986,0.2815,expert_1,69.0,,unknown
+R0041,IMG_1618_JPG_jpg.rf.210ab64420ed707f582398cded281efb.jpg,Red Spider,0.999986,0.2815,expert_2,30.8,,unknown
+R0042,IMG_1731_JPG_jpg.rf.ff51a31bc856e5dc98d18feee9918851.jpg,White spot,0.98469,0.7924,expert_1,65.2,,unknown
+R0042,IMG_1731_JPG_jpg.rf.ff51a31bc856e5dc98d18feee9918851.jpg,White spot,0.98469,0.7924,expert_2,64.6,,unknown
+R0043,IMG_2961_JPG_jpg.rf.8fb73ed084bbfbe509466484a04716b2.jpg,White spot,0.977607,0.8905,expert_1,33.2,,known
+R0043,IMG_2961_JPG_jpg.rf.8fb73ed084bbfbe509466484a04716b2.jpg,White spot,0.977607,0.8905,expert_2,75.6,,unknown
+R0044,IMG_1908_JPG_jpg.rf.9a8f326e79fa7a4340979306c5adc078.jpg,White spot,0.933189,0.8388,expert_1,24.2,,unknown
+R0044,IMG_1908_JPG_jpg.rf.9a8f326e79fa7a4340979306c5adc078.jpg,White spot,0.933189,0.8388,expert_2,89.9,,unknown
+R0045,IMG_1669_JPG_jpg.rf.9b53e0c275df00d36eddc1d75a6a49d6.jpg,White spot,0.87257,0.8515,expert_1,24.5,,unknown
+R0045,IMG_1669_JPG_jpg.rf.9b53e0c275df00d36eddc1d75a6a49d6.jpg,White spot,0.87257,0.8515,expert_2,68.6,,unknown
+R0046,IMG_1793_JPG_jpg.rf.088be691d30208532c9289792c8bb365.jpg,White spot,0.999665,0.3779,expert_1,28.0,,unknown
+R0046,IMG_1793_JPG_jpg.rf.088be691d30208532c9289792c8bb365.jpg,White spot,0.999665,0.3779,expert_2,43.3,,unknown
+R0047,IMG_1886_JPG_jpg.rf.4a5a182cb7001d529e315b8ab887baf9.jpg,Red Spider,0.792719,0.7783,expert_1,47.1,,unknown
+R0047,IMG_1886_JPG_jpg.rf.4a5a182cb7001d529e315b8ab887baf9.jpg,Red Spider,0.792719,0.7783,expert_2,42.9,,unknown
+R0048,IMG_1912_JPG_jpg.rf.64db7cc4a63a494b40bc09fa88f511a8.jpg,Red Spider,0.995086,0.7794,expert_1,34.8,,unknown
+R0048,IMG_1912_JPG_jpg.rf.64db7cc4a63a494b40bc09fa88f511a8.jpg,Red Spider,0.995086,0.7794,expert_2,32.8,,unknown
+R0049,IMG_0833_JPG_jpg.rf.f34a9baea89d4de11fee8ec7741437e9.jpg,White spot,0.987857,0.5248,expert_1,50.4,,unknown
+R0049,IMG_0833_JPG_jpg.rf.f34a9baea89d4de11fee8ec7741437e9.jpg,White spot,0.987857,0.5248,expert_2,40.6,,unknown
+R0050,IMG_1608_JPG_jpg.rf.ba790245fc0c0e7e5f3b5c999565f01e.jpg,White spot,0.898806,0.7618,expert_1,86.4,,unknown
+R0050,IMG_1608_JPG_jpg.rf.ba790245fc0c0e7e5f3b5c999565f01e.jpg,White spot,0.898806,0.7618,expert_2,29.2,,unknown
+R0051,IMG_0877_JPG_jpg.rf.f0165421f5b12c992a953d06f6361854.jpg,White spot,0.999688,0.551,expert_1,29.8,,unknown
+R0051,IMG_0877_JPG_jpg.rf.f0165421f5b12c992a953d06f6361854.jpg,White spot,0.999688,0.551,expert_2,64.9,,unknown
+R0052,IMG_1740_JPG_jpg.rf.5ea55c0aa7328c97622efc8653f0994d.jpg,White spot,0.986393,0.6546,expert_1,69.8,,unknown
+R0052,IMG_1740_JPG_jpg.rf.5ea55c0aa7328c97622efc8653f0994d.jpg,White spot,0.986393,0.6546,expert_2,83.4,,unknown
+R0053,IMG_2057_JPG_jpg.rf.8a2c0df90bb73e1a2813fcc2d13f5e09.jpg,Tea Mosquito bug,0.996478,0.2729,expert_1,57.2,,unknown
+R0053,IMG_2057_JPG_jpg.rf.8a2c0df90bb73e1a2813fcc2d13f5e09.jpg,Tea Mosquito bug,0.996478,0.2729,expert_2,78.3,,unknown
+R0054,IMG_1628_JPG_jpg.rf.d782b1f15c7eb04534bf17d5341c1d86.jpg,Black rot,1.0,0.3569,expert_1,72.3,,unknown
+R0054,IMG_1628_JPG_jpg.rf.d782b1f15c7eb04534bf17d5341c1d86.jpg,Black rot,1.0,0.3569,expert_2,27.2,,unknown
+R0055,IMG_1790_JPG_jpg.rf.0c5f9063bb1dd200b33e796238c47818.jpg,Black rot,0.999476,0.3399,expert_1,55.1,,unknown
+R0055,IMG_1790_JPG_jpg.rf.0c5f9063bb1dd200b33e796238c47818.jpg,Black rot,0.999476,0.3399,expert_2,26.7,,unknown
+R0056,IMG_2954_JPG_jpg.rf.6e9bcc0896d704e068ef6b30f284df0d.jpg,White spot,0.979019,0.8734,expert_1,56.3,,unknown
+R0056,IMG_2954_JPG_jpg.rf.6e9bcc0896d704e068ef6b30f284df0d.jpg,White spot,0.979019,0.8734,expert_2,64.2,,uncertain
+R0057,IMG_2427_JPG_jpg.rf.2b44d07dbc9b078db9474b5bd889afb5.jpg,Black rot,0.999915,0.2737,expert_1,58.0,,unknown
+R0057,IMG_2427_JPG_jpg.rf.2b44d07dbc9b078db9474b5bd889afb5.jpg,Black rot,0.999915,0.2737,expert_2,20.6,,unknown
+R0058,IMG_3042_JPG_jpg.rf.7912050e6efc7c194e371c3df7ab27e0.jpg,Tea Mosquito bug,0.999959,0.528,expert_1,53.7,,unknown
+R0058,IMG_3042_JPG_jpg.rf.7912050e6efc7c194e371c3df7ab27e0.jpg,Tea Mosquito bug,0.999959,0.528,expert_2,66.7,,known
+R0059,IMG_2514_JPG_jpg.rf.9dff16d2e5b22a9d2f8a6fa6d9b98650.jpg,Tea Mosquito bug,0.950561,0.8963,expert_1,68.9,,known
+R0059,IMG_2514_JPG_jpg.rf.9dff16d2e5b22a9d2f8a6fa6d9b98650.jpg,Tea Mosquito bug,0.950561,0.8963,expert_2,58.1,,known
+R0060,IMG_1944_JPG_jpg.rf.fd53cf75efc29f8786f71262ee0343a6.jpg,Red Spider,0.999997,0.6806,expert_1,86.5,,unknown
+R0060,IMG_1944_JPG_jpg.rf.fd53cf75efc29f8786f71262ee0343a6.jpg,Red Spider,0.999997,0.6806,expert_2,25.8,,unknown
+R0061,IMG_2830_JPG_jpg.rf.78f8ca70cb51c94273b66bd5ea6be33c.jpg,White spot,0.757744,0.8231,expert_1,23.0,,unknown
+R0061,IMG_2830_JPG_jpg.rf.78f8ca70cb51c94273b66bd5ea6be33c.jpg,White spot,0.757744,0.8231,expert_2,78.5,,unknown
+R0062,IMG_1755_JPG_jpg.rf.95595956127b9ad39b86d01d9f3b9ce9.jpg,White spot,0.991299,0.8038,expert_1,64.0,,unknown
+R0062,IMG_1755_JPG_jpg.rf.95595956127b9ad39b86d01d9f3b9ce9.jpg,White spot,0.991299,0.8038,expert_2,79.9,,unknown
+R0063,IMG_1704_JPG_jpg.rf.3e77c9b4e44da2270dd6a9c8fabcf0c5.jpg,White spot,0.959034,0.8812,expert_1,24.1,,unknown
+R0063,IMG_1704_JPG_jpg.rf.3e77c9b4e44da2270dd6a9c8fabcf0c5.jpg,White spot,0.959034,0.8812,expert_2,25.8,,unknown
+R0064,IMG_2964_JPG_jpg.rf.57feac4a5940d294f4b16811cb6a5bde.jpg,White spot,0.988674,0.5268,expert_1,85.0,,unknown
+R0064,IMG_2964_JPG_jpg.rf.57feac4a5940d294f4b16811cb6a5bde.jpg,White spot,0.988674,0.5268,expert_2,37.1,,unknown
+R0065,IMG_1619_JPG_jpg.rf.75068184d3dba75335ee2d042fa50cf2.jpg,Black rot,0.993756,0.2878,expert_1,22.8,,unknown
+R0065,IMG_1619_JPG_jpg.rf.75068184d3dba75335ee2d042fa50cf2.jpg,Black rot,0.993756,0.2878,expert_2,41.3,,unknown
+R0066,IMG_1968_JPG_jpg.rf.c4a9e4a77751a894e2cc9296d3c98542.jpg,Tea Mosquito bug,0.998678,0.4631,expert_1,38.1,,known
+R0066,IMG_1968_JPG_jpg.rf.c4a9e4a77751a894e2cc9296d3c98542.jpg,Tea Mosquito bug,0.998678,0.4631,expert_2,33.0,,unknown
+R0067,IMG_1757_JPG_jpg.rf.7e4d3fa73bcbfc21cdd20ab22aa51c5f.jpg,White spot,0.985337,0.6669,expert_1,69.8,,unknown
+R0067,IMG_1757_JPG_jpg.rf.7e4d3fa73bcbfc21cdd20ab22aa51c5f.jpg,White spot,0.985337,0.6669,expert_2,60.1,,unknown
+R0068,IMG_1714_JPG_jpg.rf.3740459639674949a0ab4476950f9c84.jpg,White spot,0.99196,0.5972,expert_1,69.4,,unknown
+R0068,IMG_1714_JPG_jpg.rf.3740459639674949a0ab4476950f9c84.jpg,White spot,0.99196,0.5972,expert_2,43.0,,unknown
+R0069,IMG_1821_JPG_jpg.rf.47e7e50b06584f3df7ce075292cd07c4.jpg,Tea Mosquito bug,0.969283,0.7206,expert_1,71.7,,unknown
+R0069,IMG_1821_JPG_jpg.rf.47e7e50b06584f3df7ce075292cd07c4.jpg,Tea Mosquito bug,0.969283,0.7206,expert_2,64.5,,unknown
+R0070,IMG_1768_JPG_jpg.rf.338d7f4c1178faa8df85d59f8400fb4c.jpg,Black rot,0.99998,0.4466,expert_1,77.7,,unknown
+R0070,IMG_1768_JPG_jpg.rf.338d7f4c1178faa8df85d59f8400fb4c.jpg,Black rot,0.99998,0.4466,expert_2,77.3,,unknown
+R0071,IMG_1733_JPG_jpg.rf.bb236bf1d8dfe166e6d34c0d8b5c216c.jpg,White spot,0.987741,0.5554,expert_1,83.2,,unknown
+R0071,IMG_1733_JPG_jpg.rf.bb236bf1d8dfe166e6d34c0d8b5c216c.jpg,White spot,0.987741,0.5554,expert_2,80.7,,unknown
+R0072,IMG_1646_JPG_jpg.rf.584a287fa4e7ee800bfe28fa5c69b809.jpg,White spot,0.986411,0.6539,expert_1,52.3,,known
+R0072,IMG_1646_JPG_jpg.rf.584a287fa4e7ee800bfe28fa5c69b809.jpg,White spot,0.986411,0.6539,expert_2,64.0,,unknown
+R0073,IMG_1751_JPG_jpg.rf.4fe9794246de4a9ff8f1c1a76adde7a2.jpg,White spot,0.969072,0.8056,expert_1,68.4,,unknown
+R0073,IMG_1751_JPG_jpg.rf.4fe9794246de4a9ff8f1c1a76adde7a2.jpg,White spot,0.969072,0.8056,expert_2,56.7,,unknown
+R0074,IMG_1732_JPG_jpg.rf.b60b79804a86030aac2e2083f6b8bc2f.jpg,White spot,0.928782,0.8934,expert_1,73.4,,unknown
+R0074,IMG_1732_JPG_jpg.rf.b60b79804a86030aac2e2083f6b8bc2f.jpg,White spot,0.928782,0.8934,expert_2,45.6,,uncertain
+R0075,IMG_1847_JPG_jpg.rf.7bf16a8d73864e0ed95bd3bcf12ced74.jpg,White spot,0.886538,0.8616,expert_1,29.1,,unknown
+R0075,IMG_1847_JPG_jpg.rf.7bf16a8d73864e0ed95bd3bcf12ced74.jpg,White spot,0.886538,0.8616,expert_2,61.9,,unknown
+R0076,IMG_1610_JPG_jpg.rf.2e09a2da5983253a76acf07f5093cb83.jpg,Red Spider,0.99999,0.3952,expert_1,80.9,,unknown
+R0076,IMG_1610_JPG_jpg.rf.2e09a2da5983253a76acf07f5093cb83.jpg,Red Spider,0.99999,0.3952,expert_2,34.2,,known
+R0077,IMG_1964_JPG_jpg.rf.2b648baa4d9e021013069359081b9e4d.jpg,Tea Mosquito bug,0.953374,0.8061,expert_1,59.1,,unknown
+R0077,IMG_1964_JPG_jpg.rf.2b648baa4d9e021013069359081b9e4d.jpg,Tea Mosquito bug,0.953374,0.8061,expert_2,76.7,,unknown
+R0078,IMG_1659_JPG_jpg.rf.f9c5f8bfcf4c84e981d2689863dac74c.jpg,White spot,0.992978,0.4901,expert_1,45.0,,unknown
+R0078,IMG_1659_JPG_jpg.rf.f9c5f8bfcf4c84e981d2689863dac74c.jpg,White spot,0.992978,0.4901,expert_2,42.5,,unknown
+R0079,IMG_1959_JPG_jpg.rf.bfe3fc8022629a74ab171f19cb2205bb.jpg,Tea Mosquito bug,0.99521,0.6731,expert_1,49.8,,unknown
+R0079,IMG_1959_JPG_jpg.rf.bfe3fc8022629a74ab171f19cb2205bb.jpg,Tea Mosquito bug,0.99521,0.6731,expert_2,22.0,,known
+R0080,IMG_1622_JPG_jpg.rf.6e9a40d7f0634eee9fe640eaf1510e7f.jpg,Black rot,1.0,0.6643,expert_1,49.9,,known
+R0080,IMG_1622_JPG_jpg.rf.6e9a40d7f0634eee9fe640eaf1510e7f.jpg,Black rot,1.0,0.6643,expert_2,86.2,,unknown
+R0081,IMG_1851_JPG_jpg.rf.47673070fd06c9f0b40b44d6cc192d06.jpg,White spot,0.993893,0.8137,expert_1,45.0,,unknown
+R0081,IMG_1851_JPG_jpg.rf.47673070fd06c9f0b40b44d6cc192d06.jpg,White spot,0.993893,0.8137,expert_2,28.7,,unknown
+R0082,IMG_0874_JPG_jpg.rf.4a37d6f0cbd06df93333d37137c2da62.jpg,White spot,0.999999,0.8448,expert_1,41.2,,unknown
+R0082,IMG_0874_JPG_jpg.rf.4a37d6f0cbd06df93333d37137c2da62.jpg,White spot,0.999999,0.8448,expert_2,41.9,,unknown
+R0083,IMG_2812_JPG_jpg.rf.99b95d3a6898eb1c1d05c513dec8ba20.jpg,White spot,0.983435,0.864,expert_1,75.5,,unknown
+R0083,IMG_2812_JPG_jpg.rf.99b95d3a6898eb1c1d05c513dec8ba20.jpg,White spot,0.983435,0.864,expert_2,28.7,,unknown
+R0084,IMG_2771_JPG_jpg.rf.63248efd924301fe397e1002a0c16de3.jpg,White spot,0.997711,0.4679,expert_1,59.9,,unknown
+R0084,IMG_2771_JPG_jpg.rf.63248efd924301fe397e1002a0c16de3.jpg,White spot,0.997711,0.4679,expert_2,27.7,,unknown
+R0085,IMG_0872_JPG_jpg.rf.e4b1500e9e9e36fb8827164d2d7d650a.jpg,White spot,0.923298,0.8058,expert_1,87.3,,unknown
+R0085,IMG_0872_JPG_jpg.rf.e4b1500e9e9e36fb8827164d2d7d650a.jpg,White spot,0.923298,0.8058,expert_2,51.1,,unknown
+R0086,IMG_2426_JPG_jpg.rf.482a7a2cafd953651bda1b781a211025.jpg,Black rot,0.999267,0.3147,expert_1,32.1,,unknown
+R0086,IMG_2426_JPG_jpg.rf.482a7a2cafd953651bda1b781a211025.jpg,Black rot,0.999267,0.3147,expert_2,70.5,,unknown
+R0087,IMG_1922_JPG_jpg.rf.c05f007c0738c928d30f2da6f2eb3edf.jpg,Red Spider,0.999997,0.6823,expert_1,63.8,,unknown
+R0087,IMG_1922_JPG_jpg.rf.c05f007c0738c928d30f2da6f2eb3edf.jpg,Red Spider,0.999997,0.6823,expert_2,42.0,,unknown
+R0088,IMG_1661_JPG_jpg.rf.83b8171bebbc708179b6357e964eea79.jpg,White spot,0.983607,0.567,expert_1,75.8,,unknown
+R0088,IMG_1661_JPG_jpg.rf.83b8171bebbc708179b6357e964eea79.jpg,White spot,0.983607,0.567,expert_2,55.8,,unknown
+R0089,IMG_1746_JPG_jpg.rf.a9076fd282ee8806fa22804ea5deea3d.jpg,White spot,0.886727,0.8141,expert_1,58.6,,unknown
+R0089,IMG_1746_JPG_jpg.rf.a9076fd282ee8806fa22804ea5deea3d.jpg,White spot,0.886727,0.8141,expert_2,38.0,,unknown
+R0090,IMG_1692_JPG_jpg.rf.8f5c15bb24ac33959512a7894868bf9d.jpg,White spot,0.969045,0.5106,expert_1,75.8,,unknown
+R0090,IMG_1692_JPG_jpg.rf.8f5c15bb24ac33959512a7894868bf9d.jpg,White spot,0.969045,0.5106,expert_2,48.2,,unknown
+R0091,IMG_2011_JPG_jpg.rf.dde9f608967cc17340db0cf501f061b8.jpg,Red Spider,0.999953,0.549,expert_1,21.4,,unknown
+R0091,IMG_2011_JPG_jpg.rf.dde9f608967cc17340db0cf501f061b8.jpg,Red Spider,0.999953,0.549,expert_2,31.8,,unknown
+R0092,IMG_0784_JPG_jpg.rf.0079f719b859b35f92a75450f0a35d25.jpg,Black rot,0.999285,0.4336,expert_1,44.5,,unknown
+R0092,IMG_0784_JPG_jpg.rf.0079f719b859b35f92a75450f0a35d25.jpg,Black rot,0.999285,0.4336,expert_2,42.4,,unknown
+R0093,IMG_2115_JPG_jpg.rf.eb0ecafad756b38529f166ee9cbba25a.jpg,Tea Mosquito bug,0.950689,0.7869,expert_1,55.9,,known
+R0093,IMG_2115_JPG_jpg.rf.eb0ecafad756b38529f166ee9cbba25a.jpg,Tea Mosquito bug,0.950689,0.7869,expert_2,60.6,,known
+R0094,IMG_1952_JPG_jpg.rf.c9fab167d2d8ed0bb58953009e0ef67f.jpg,Tea Mosquito bug,0.997506,0.4424,expert_1,64.3,,unknown
+R0094,IMG_1952_JPG_jpg.rf.c9fab167d2d8ed0bb58953009e0ef67f.jpg,Tea Mosquito bug,0.997506,0.4424,expert_2,41.2,,unknown
+R0095,IMG_2955_JPG_jpg.rf.0f6bb92fad6a51cf2a1dfa00c841be5c.jpg,White spot,0.899088,0.8769,expert_1,20.6,,unknown
+R0095,IMG_2955_JPG_jpg.rf.0f6bb92fad6a51cf2a1dfa00c841be5c.jpg,White spot,0.899088,0.8769,expert_2,81.2,,unknown
+R0096,IMG_1720_JPG_jpg.rf.6cdafcd4b0d176e681d14230cd8c06b0.jpg,Red Spider,0.998813,0.263,expert_1,82.4,,known
+R0096,IMG_1720_JPG_jpg.rf.6cdafcd4b0d176e681d14230cd8c06b0.jpg,Red Spider,0.998813,0.263,expert_2,87.2,,unknown
+R0097,IMG_2761_JPG_jpg.rf.7adac4e14f675d5e259c3ca407f38923.jpg,White spot,0.83183,0.7752,expert_1,30.3,,unknown
+R0097,IMG_2761_JPG_jpg.rf.7adac4e14f675d5e259c3ca407f38923.jpg,White spot,0.83183,0.7752,expert_2,67.7,,unknown
+R0098,IMG_1852_JPG_jpg.rf.e627275a49b4344f2ca470f855a05357.jpg,White spot,0.969035,0.807,expert_1,32.1,,uncertain
+R0098,IMG_1852_JPG_jpg.rf.e627275a49b4344f2ca470f855a05357.jpg,White spot,0.969035,0.807,expert_2,55.1,,unknown
+R0099,IMG_1744_JPG_jpg.rf.996fad7cf727fbb501fbb586fea49e52.jpg,White spot,0.782132,0.845,expert_1,26.5,,known
+R0099,IMG_1744_JPG_jpg.rf.996fad7cf727fbb501fbb586fea49e52.jpg,White spot,0.782132,0.845,expert_2,70.1,,unknown
+R0100,IMG_1784_JPG_jpg.rf.57c66e42b39db84407f58128ebd461f5.jpg,Black rot,0.999703,0.3936,expert_1,56.9,,unknown
+R0100,IMG_1784_JPG_jpg.rf.57c66e42b39db84407f58128ebd461f5.jpg,Black rot,0.999703,0.3936,expert_2,72.8,,unknown
+R0101,IMG_1611_JPG_jpg.rf.34925a2eeb99db4ceae3ab277c47b9b6.jpg,Red Spider,1.0,0.305,expert_1,67.2,,uncertain
+R0101,IMG_1611_JPG_jpg.rf.34925a2eeb99db4ceae3ab277c47b9b6.jpg,Red Spider,1.0,0.305,expert_2,66.9,,unknown
+R0102,IMG_2831_JPG_jpg.rf.1b29d0e73db7ff618df97954e82e8091.jpg,White spot,0.918255,0.7423,expert_1,24.7,,unknown
+R0102,IMG_2831_JPG_jpg.rf.1b29d0e73db7ff618df97954e82e8091.jpg,White spot,0.918255,0.7423,expert_2,28.9,,unknown
+R0103,IMG_1728_JPG_jpg.rf.77638a36b628ba37bd98bce0416ac6d3.jpg,White spot,0.992098,0.4884,expert_1,44.4,,unknown
+R0103,IMG_1728_JPG_jpg.rf.77638a36b628ba37bd98bce0416ac6d3.jpg,White spot,0.992098,0.4884,expert_2,63.8,,known
+R0104,IMG_1789_JPG_jpg.rf.5defb2a81427fb78416c02c33c9744ca.jpg,White spot,0.999087,0.3124,expert_1,68.9,,unknown
+R0104,IMG_1789_JPG_jpg.rf.5defb2a81427fb78416c02c33c9744ca.jpg,White spot,0.999087,0.3124,expert_2,61.3,,unknown
+R0105,IMG_1897_JPG_jpg.rf.8f61f51ab5193b3f715078a47a2dff71.jpg,Tea Mosquito bug,0.999668,0.6712,expert_1,86.6,,unknown
+R0105,IMG_1897_JPG_jpg.rf.8f61f51ab5193b3f715078a47a2dff71.jpg,Tea Mosquito bug,0.999668,0.6712,expert_2,44.4,,unknown
+R0106,IMG_1745_JPG_jpg.rf.4916b257beb42ff4609d0847009a594e.jpg,White spot,0.997225,0.5844,expert_1,68.8,,unknown
+R0106,IMG_1745_JPG_jpg.rf.4916b257beb42ff4609d0847009a594e.jpg,White spot,0.997225,0.5844,expert_2,82.8,,known
+R0107,IMG_1799_JPG_jpg.rf.599f9cbf98e172760cb65c122689e27e.jpg,White spot,0.999166,0.503,expert_1,43.6,,unknown
+R0107,IMG_1799_JPG_jpg.rf.599f9cbf98e172760cb65c122689e27e.jpg,White spot,0.999166,0.503,expert_2,77.9,,unknown
+R0108,IMG_1862_JPG_jpg.rf.a20fdd6fd6e7bd845a214348783b4bb6.jpg,White spot,0.753655,0.8647,expert_1,64.6,,unknown
+R0108,IMG_1862_JPG_jpg.rf.a20fdd6fd6e7bd845a214348783b4bb6.jpg,White spot,0.753655,0.8647,expert_2,84.5,,unknown
+R0109,IMG_1681_JPG_jpg.rf.084d3410bf35a98528a298401c2f6b6e.jpg,White spot,0.955937,0.5851,expert_1,36.9,,unknown
+R0109,IMG_1681_JPG_jpg.rf.084d3410bf35a98528a298401c2f6b6e.jpg,White spot,0.955937,0.5851,expert_2,61.1,,unknown
+R0110,IMG_0855_JPG_jpg.rf.cc46d64e3e29f44eb72e1206b48bf175.jpg,Red Spider,0.999998,0.6587,expert_1,43.0,,unknown
+R0110,IMG_0855_JPG_jpg.rf.cc46d64e3e29f44eb72e1206b48bf175.jpg,Red Spider,0.999998,0.6587,expert_2,42.3,,unknown
+R0111,IMG_2764_JPG_jpg.rf.ec26357266b71a376b64257fc05006df.jpg,White spot,0.997291,0.8092,expert_1,25.9,,unknown
+R0111,IMG_2764_JPG_jpg.rf.ec26357266b71a376b64257fc05006df.jpg,White spot,0.997291,0.8092,expert_2,28.0,,unknown
+R0112,IMG_0792_JPG_jpg.rf.e22febd0ba2979e5f7fc2b505c518843.jpg,Black rot,0.999999,0.6297,expert_1,43.0,,unknown
+R0112,IMG_0792_JPG_jpg.rf.e22febd0ba2979e5f7fc2b505c518843.jpg,Black rot,0.999999,0.6297,expert_2,22.1,,unknown
+R0113,IMG_2028_JPG_jpg.rf.75ce52ed14053c560f68f5d39615b1d7.jpg,Black rot,0.999809,0.7092,expert_1,34.8,,unknown
+R0113,IMG_2028_JPG_jpg.rf.75ce52ed14053c560f68f5d39615b1d7.jpg,Black rot,0.999809,0.7092,expert_2,71.8,,known
+R0114,IMG_1898_JPG_jpg.rf.7d22831a56975089445d0a3d50123e34.jpg,Red Spider,0.896429,0.8247,expert_1,79.8,,unknown
+R0114,IMG_1898_JPG_jpg.rf.7d22831a56975089445d0a3d50123e34.jpg,Red Spider,0.896429,0.8247,expert_2,78.5,,uncertain
+R0115,IMG_1643_JPG_jpg.rf.c81da1f3348a0cad1c4d4edbf68d6ed7.jpg,White spot,0.993039,0.6904,expert_1,29.2,,unknown
+R0115,IMG_1643_JPG_jpg.rf.c81da1f3348a0cad1c4d4edbf68d6ed7.jpg,White spot,0.993039,0.6904,expert_2,76.6,,uncertain
+R0116,IMG_1837_JPG_jpg.rf.2bf654459dd84321940f678d83dea7e5.jpg,White spot,0.836851,0.8182,expert_1,28.4,,known
+R0116,IMG_1837_JPG_jpg.rf.2bf654459dd84321940f678d83dea7e5.jpg,White spot,0.836851,0.8182,expert_2,22.0,,unknown
+R0117,IMG_1805_JPG_jpg.rf.22b8ca75d5316a091568614c844255af.jpg,Healthy,0.998589,0.5116,expert_1,42.9,,known
+R0117,IMG_1805_JPG_jpg.rf.22b8ca75d5316a091568614c844255af.jpg,Healthy,0.998589,0.5116,expert_2,72.2,,unknown
+R0118,IMG_0880_JPG_jpg.rf.b0fc14f764f7716ec91c35cf6d0c38e1.jpg,White spot,0.818906,0.7842,expert_1,78.8,,unknown
+R0118,IMG_0880_JPG_jpg.rf.b0fc14f764f7716ec91c35cf6d0c38e1.jpg,White spot,0.818906,0.7842,expert_2,80.6,,unknown
+R0119,IMG_2947_JPG_jpg.rf.c62ebe87eb519f6add8efd999bad40f0.jpg,White spot,0.996735,0.8796,expert_1,46.2,,unknown
+R0119,IMG_2947_JPG_jpg.rf.c62ebe87eb519f6add8efd999bad40f0.jpg,White spot,0.996735,0.8796,expert_2,50.5,,unknown
+R0120,IMG_1704_JPG_jpg.rf.ec7b8b20114eb04f33bc320d6817e436.jpg,White spot,0.959034,0.8812,expert_1,76.5,,unknown
+R0120,IMG_1704_JPG_jpg.rf.ec7b8b20114eb04f33bc320d6817e436.jpg,White spot,0.959034,0.8812,expert_2,49.3,,unknown
+R0121,IMG_0920_JPG_jpg.rf.eeebf7f907fa70855d10d2834a8df2f6.jpg,Red Spider,0.999073,0.5476,expert_1,26.2,,unknown
+R0121,IMG_0920_JPG_jpg.rf.eeebf7f907fa70855d10d2834a8df2f6.jpg,Red Spider,0.999073,0.5476,expert_2,62.8,,unknown
+R0122,IMG_2058_JPG_jpg.rf.3107cee4c575cc85c923e6e5cbd5ac57.jpg,Black rot,0.973303,0.6239,expert_1,46.9,,known
+R0122,IMG_2058_JPG_jpg.rf.3107cee4c575cc85c923e6e5cbd5ac57.jpg,Black rot,0.973303,0.6239,expert_2,51.9,,unknown
+R0123,IMG_2956_JPG_jpg.rf.6d3f92921395ec00e16b3af2622d3dd0.jpg,White spot,0.80384,0.8743,expert_1,31.5,,unknown
+R0123,IMG_2956_JPG_jpg.rf.6d3f92921395ec00e16b3af2622d3dd0.jpg,White spot,0.80384,0.8743,expert_2,61.6,,unknown
+R0124,IMG_2831_JPG_jpg.rf.20ef5ef91761ea66dc55b450e7014f68.jpg,White spot,0.918255,0.7423,expert_1,82.7,,unknown
+R0124,IMG_2831_JPG_jpg.rf.20ef5ef91761ea66dc55b450e7014f68.jpg,White spot,0.918255,0.7423,expert_2,31.5,,unknown
+R0125,IMG_1693_JPG_jpg.rf.27dd89c41b2585e40350b67dd94c74b3.jpg,White spot,0.9922,0.5148,expert_1,65.7,,unknown
+R0125,IMG_1693_JPG_jpg.rf.27dd89c41b2585e40350b67dd94c74b3.jpg,White spot,0.9922,0.5148,expert_2,48.3,,unknown
+R0126,IMG_1811_JPG_jpg.rf.511e34f3cf6e65d71fda2dcb4ede8ff2.jpg,Healthy,0.99959,0.2976,expert_1,49.1,,unknown
+R0126,IMG_1811_JPG_jpg.rf.511e34f3cf6e65d71fda2dcb4ede8ff2.jpg,Healthy,0.99959,0.2976,expert_2,23.8,,unknown
+R0127,IMG_1641_JPG_jpg.rf.d61e8e1650c44b684dc7c3160267f9da.jpg,White spot,0.999268,0.4152,expert_1,65.1,,unknown
+R0127,IMG_1641_JPG_jpg.rf.d61e8e1650c44b684dc7c3160267f9da.jpg,White spot,0.999268,0.4152,expert_2,82.0,,known
+R0128,IMG_2758_JPG_jpg.rf.f4c38063ee7fe0f2670749a41d4a60a5.jpg,White spot,0.98942,0.8144,expert_1,59.2,,unknown
+R0128,IMG_2758_JPG_jpg.rf.f4c38063ee7fe0f2670749a41d4a60a5.jpg,White spot,0.98942,0.8144,expert_2,51.1,,unknown
+R0129,IMG_2428_JPG_jpg.rf.37acadc35d9e915589e3e9b47197f692.jpg,White spot,0.990532,0.6278,expert_1,82.9,,unknown
+R0129,IMG_2428_JPG_jpg.rf.37acadc35d9e915589e3e9b47197f692.jpg,White spot,0.990532,0.6278,expert_2,81.2,,unknown
+R0130,IMG_0836_JPG_jpg.rf.e23c92ee2598a9abe9318b5cd84f5fc3.jpg,Brown blight,1.0,0.7049,expert_1,58.5,,unknown
+R0130,IMG_0836_JPG_jpg.rf.e23c92ee2598a9abe9318b5cd84f5fc3.jpg,Brown blight,1.0,0.7049,expert_2,45.2,,unknown
+R0131,IMG_1939_JPG_jpg.rf.a9191afc9232d8ba9f9618bc61b4368e.jpg,Black rot,0.994401,0.4154,expert_1,79.3,,unknown
+R0131,IMG_1939_JPG_jpg.rf.a9191afc9232d8ba9f9618bc61b4368e.jpg,Black rot,0.994401,0.4154,expert_2,43.6,,unknown
+R0132,IMG_1966_JPG_jpg.rf.4564001853c36d618168ece312039e6d.jpg,Tea Mosquito bug,0.975599,0.6432,expert_1,85.8,,unknown
+R0132,IMG_1966_JPG_jpg.rf.4564001853c36d618168ece312039e6d.jpg,Tea Mosquito bug,0.975599,0.6432,expert_2,29.1,,unknown
+R0133,IMG_1792_JPG_jpg.rf.a19b0a40c2a6f0477ca07522a36c97a7.jpg,Black rot,0.999614,0.3996,expert_1,52.4,,unknown
+R0133,IMG_1792_JPG_jpg.rf.a19b0a40c2a6f0477ca07522a36c97a7.jpg,Black rot,0.999614,0.3996,expert_2,62.2,,unknown
+R0134,IMG_1605_JPG_jpg.rf.9940029de986016d1c5d7ecab039fbe6.jpg,White spot,0.951671,0.7449,expert_1,67.7,,known
+R0134,IMG_1605_JPG_jpg.rf.9940029de986016d1c5d7ecab039fbe6.jpg,White spot,0.951671,0.7449,expert_2,20.1,,unknown
+R0135,IMG_1726_JPG_jpg.rf.b8c9a3bc55167ec01499eb2f4ad8065c.jpg,White spot,0.987579,0.4774,expert_1,84.2,,unknown
+R0135,IMG_1726_JPG_jpg.rf.b8c9a3bc55167ec01499eb2f4ad8065c.jpg,White spot,0.987579,0.4774,expert_2,56.1,,unknown
+R0136,IMG_1796_JPG_jpg.rf.1822ec990f179cad8676167e45cecd25.jpg,White spot,0.999379,0.68,expert_1,35.1,,unknown
+R0136,IMG_1796_JPG_jpg.rf.1822ec990f179cad8676167e45cecd25.jpg,White spot,0.999379,0.68,expert_2,87.1,,unknown
+R0137,IMG_1662_JPG_jpg.rf.e3bff3f20893b5daa1522450a2cdcdd0.jpg,White spot,0.99836,0.2557,expert_1,63.4,,unknown
+R0137,IMG_1662_JPG_jpg.rf.e3bff3f20893b5daa1522450a2cdcdd0.jpg,White spot,0.99836,0.2557,expert_2,26.4,,unknown
+R0138,IMG_1748_JPG_jpg.rf.4df29899ac4753b989ffa5fb111dbc46.jpg,White spot,0.956814,0.8366,expert_1,38.1,,unknown
+R0138,IMG_1748_JPG_jpg.rf.4df29899ac4753b989ffa5fb111dbc46.jpg,White spot,0.956814,0.8366,expert_2,32.3,,known
+R0139,IMG_2949_JPG_jpg.rf.c8ef8948b7d06b8d331d8a5380dd9ce2.jpg,White spot,0.999318,0.9044,expert_1,38.5,,unknown
+R0139,IMG_2949_JPG_jpg.rf.c8ef8948b7d06b8d331d8a5380dd9ce2.jpg,White spot,0.999318,0.9044,expert_2,41.7,,unknown
+R0140,IMG_0918_JPG_jpg.rf.66627ae169f7891b95a76567df3d1964.jpg,White spot,0.990159,0.4626,expert_1,22.3,,uncertain
+R0140,IMG_0918_JPG_jpg.rf.66627ae169f7891b95a76567df3d1964.jpg,White spot,0.990159,0.4626,expert_2,20.1,,known
+R0141,IMG_2816_JPG_jpg.rf.5e2719397b37b040096993cee3a2f33e.jpg,White spot,0.988341,0.839,expert_1,25.9,,unknown
+R0141,IMG_2816_JPG_jpg.rf.5e2719397b37b040096993cee3a2f33e.jpg,White spot,0.988341,0.839,expert_2,61.0,,unknown
+R0142,IMG_1827_JPG_jpg.rf.8e706e6ef34f4d7e6c7f494dde0d26de.jpg,White spot,0.811919,0.844,expert_1,21.1,,unknown
+R0142,IMG_1827_JPG_jpg.rf.8e706e6ef34f4d7e6c7f494dde0d26de.jpg,White spot,0.811919,0.844,expert_2,71.7,,unknown
+R0143,IMG_1820_JPG_jpg.rf.db0349ab621aaadee0607679b2ff2379.jpg,White spot,0.975767,0.8683,expert_1,87.9,,unknown
+R0143,IMG_1820_JPG_jpg.rf.db0349ab621aaadee0607679b2ff2379.jpg,White spot,0.975767,0.8683,expert_2,28.6,,unknown
+R0144,IMG_1705_JPG_jpg.rf.f2b2480261a8db32c274fab39aebf69c.jpg,White spot,0.967682,0.8898,expert_1,77.0,,unknown
+R0144,IMG_1705_JPG_jpg.rf.f2b2480261a8db32c274fab39aebf69c.jpg,White spot,0.967682,0.8898,expert_2,51.9,,unknown
+R0145,IMG_1612_JPG_jpg.rf.046616c34bc0cb66db64d552a6aaedfb.jpg,Red Spider,0.999691,0.3401,expert_1,77.9,,unknown
+R0145,IMG_1612_JPG_jpg.rf.046616c34bc0cb66db64d552a6aaedfb.jpg,Red Spider,0.999691,0.3401,expert_2,54.7,,known
+R0146,IMG_2951_JPG_jpg.rf.0aba32d93be89ec9391b302f2ca3f0a6.jpg,White spot,0.851579,0.9054,expert_1,89.9,,uncertain
+R0146,IMG_2951_JPG_jpg.rf.0aba32d93be89ec9391b302f2ca3f0a6.jpg,White spot,0.851579,0.9054,expert_2,47.8,,unknown
+R0147,IMG_2066_JPG_jpg.rf.798a000d0405c8ecf97320b486e4d44c.jpg,Tea Mosquito bug,0.997474,0.6194,expert_1,69.3,,unknown
+R0147,IMG_2066_JPG_jpg.rf.798a000d0405c8ecf97320b486e4d44c.jpg,Tea Mosquito bug,0.997474,0.6194,expert_2,80.4,,unknown
+R0148,IMG_1637_JPG_jpg.rf.a5010e543885ac314bbda26e6eddfc75.jpg,White spot,0.985199,0.5452,expert_1,38.4,,unknown
+R0148,IMG_1637_JPG_jpg.rf.a5010e543885ac314bbda26e6eddfc75.jpg,White spot,0.985199,0.5452,expert_2,62.5,,unknown
+R0149,IMG_1839_JPG_jpg.rf.26e2362d06cd0fb40dd82bf508391380.jpg,White spot,0.805267,0.8583,expert_1,42.1,,uncertain
+R0149,IMG_1839_JPG_jpg.rf.26e2362d06cd0fb40dd82bf508391380.jpg,White spot,0.805267,0.8583,expert_2,33.7,,unknown
+R0150,IMG_1618_JPG_jpg.rf.4a90710703e6e73c3cde317dbfba6854.jpg,Red Spider,0.999986,0.2815,expert_1,28.4,,unknown
+R0150,IMG_1618_JPG_jpg.rf.4a90710703e6e73c3cde317dbfba6854.jpg,Red Spider,0.999986,0.2815,expert_2,74.0,,unknown
+R0151,IMG_2007_JPG_jpg.rf.f0983e659c67ecdb8c935a842499dece.jpg,White spot,0.994255,0.4611,expert_1,59.6,,unknown
+R0151,IMG_2007_JPG_jpg.rf.f0983e659c67ecdb8c935a842499dece.jpg,White spot,0.994255,0.4611,expert_2,45.7,,unknown
+R0152,IMG_2005_JPG_jpg.rf.9302dfc73c295b8e62e37acfbcbcf418.jpg,White spot,1.0,0.3302,expert_1,21.7,,unknown
+R0152,IMG_2005_JPG_jpg.rf.9302dfc73c295b8e62e37acfbcbcf418.jpg,White spot,1.0,0.3302,expert_2,46.5,,known
+R0153,IMG_1944_JPG_jpg.rf.c69b60ceb3d414c5c4a5d12b3aa0b2a0.jpg,Red Spider,0.999997,0.6806,expert_1,61.5,,unknown
+R0153,IMG_1944_JPG_jpg.rf.c69b60ceb3d414c5c4a5d12b3aa0b2a0.jpg,Red Spider,0.999997,0.6806,expert_2,72.8,,unknown
+R0154,IMG_1767_JPG_jpg.rf.5ba455616a671822aefd17a9261272c0.jpg,Black rot,0.990327,0.6763,expert_1,84.5,,unknown
+R0154,IMG_1767_JPG_jpg.rf.5ba455616a671822aefd17a9261272c0.jpg,Black rot,0.990327,0.6763,expert_2,29.9,,unknown
+R0155,IMG_1892_JPG_jpg.rf.1eb784ac915a6f163a2289066d630a1f.jpg,White spot,0.993327,0.5893,expert_1,41.7,,unknown
+R0155,IMG_1892_JPG_jpg.rf.1eb784ac915a6f163a2289066d630a1f.jpg,White spot,0.993327,0.5893,expert_2,23.1,,unknown
+R0156,IMG_1845_JPG_jpg.rf.8f19feb6a0d120cafb56bde13787fbdf.jpg,White spot,0.923,0.7886,expert_1,45.2,,unknown
+R0156,IMG_1845_JPG_jpg.rf.8f19feb6a0d120cafb56bde13787fbdf.jpg,White spot,0.923,0.7886,expert_2,70.3,,unknown
+R0157,IMG_2768_JPG_jpg.rf.22262521fae9d92d11d350dc137faab1.jpg,White spot,0.99633,0.8668,expert_1,64.3,,unknown
+R0157,IMG_2768_JPG_jpg.rf.22262521fae9d92d11d350dc137faab1.jpg,White spot,0.99633,0.8668,expert_2,36.4,,unknown
+R0158,IMG_2426_JPG_jpg.rf.c69df93fad16c4c9da78df546095a5c9.jpg,Black rot,0.999267,0.3147,expert_1,20.8,,unknown
+R0158,IMG_2426_JPG_jpg.rf.c69df93fad16c4c9da78df546095a5c9.jpg,Black rot,0.999267,0.3147,expert_2,20.8,,unknown
+R0159,IMG_1907_JPG_jpg.rf.177a01a7e1d142dece274a5c3c8c5b7f.jpg,White spot,0.904581,0.7524,expert_1,66.8,,unknown
+R0159,IMG_1907_JPG_jpg.rf.177a01a7e1d142dece274a5c3c8c5b7f.jpg,White spot,0.904581,0.7524,expert_2,51.7,,unknown
+R0160,IMG_1748_JPG_jpg.rf.e3efbea5a199e2f1516232eb689c3a1b.jpg,White spot,0.956814,0.8366,expert_1,31.2,,unknown
+R0160,IMG_1748_JPG_jpg.rf.e3efbea5a199e2f1516232eb689c3a1b.jpg,White spot,0.956814,0.8366,expert_2,55.1,,unknown
+R0161,IMG_1897_JPG_jpg.rf.f7c9eef909259b3de3c8e0b88fbf0950.jpg,Tea Mosquito bug,0.999668,0.6712,expert_1,27.6,,unknown
+R0161,IMG_1897_JPG_jpg.rf.f7c9eef909259b3de3c8e0b88fbf0950.jpg,Tea Mosquito bug,0.999668,0.6712,expert_2,53.4,,unknown
+R0162,IMG_1305_JPG_jpg.rf.343c9139581c89c0b2e5d8ea1670d03c.jpg,Healthy,0.999904,0.8777,expert_1,25.0,,known
+R0162,IMG_1305_JPG_jpg.rf.343c9139581c89c0b2e5d8ea1670d03c.jpg,Healthy,0.999904,0.8777,expert_2,77.0,,known
+R0163,IMG_2957_JPG_jpg.rf.c1c4fe5d8de348f05021cfce910cfb7a.jpg,White spot,0.965475,0.8608,expert_1,82.2,,unknown
+R0163,IMG_2957_JPG_jpg.rf.c1c4fe5d8de348f05021cfce910cfb7a.jpg,White spot,0.965475,0.8608,expert_2,75.4,,unknown
+R0164,IMG_1910_JPG_jpg.rf.a89f8ca99d51d1662f9661816aec4914.jpg,White spot,0.990781,0.6476,expert_1,22.1,,unknown
+R0164,IMG_1910_JPG_jpg.rf.a89f8ca99d51d1662f9661816aec4914.jpg,White spot,0.990781,0.6476,expert_2,67.5,,unknown
+R0165,IMG_1821_JPG_jpg.rf.f187bd1ef292df6933f987e8d072659b.jpg,Tea Mosquito bug,0.969283,0.7206,expert_1,38.1,,unknown
+R0165,IMG_1821_JPG_jpg.rf.f187bd1ef292df6933f987e8d072659b.jpg,Tea Mosquito bug,0.969283,0.7206,expert_2,44.6,,unknown
+R0166,IMG_0823_JPG_jpg.rf.02e4f9d81b9f21840526475a619dbf32.jpg,Red Spider,1.0,0.7164,expert_1,50.2,,unknown
+R0166,IMG_0823_JPG_jpg.rf.02e4f9d81b9f21840526475a619dbf32.jpg,Red Spider,1.0,0.7164,expert_2,22.4,,unknown
+R0167,IMG_0824_JPG_jpg.rf.ef3d971cbf0c1cd2f868259e1c75facd.jpg,Red Spider,1.0,0.7723,expert_1,65.9,,unknown
+R0167,IMG_0824_JPG_jpg.rf.ef3d971cbf0c1cd2f868259e1c75facd.jpg,Red Spider,1.0,0.7723,expert_2,60.8,,unknown
+R0168,IMG_1840_JPG_jpg.rf.44eddd9febd4557e1d0de4b94c972658.jpg,White spot,0.939931,0.8369,expert_1,77.0,,unknown
+R0168,IMG_1840_JPG_jpg.rf.44eddd9febd4557e1d0de4b94c972658.jpg,White spot,0.939931,0.8369,expert_2,27.0,,unknown
+R0169,IMG_1667_JPG_jpg.rf.2f5e37a66eebe53d6b33c10d3a100d60.jpg,White spot,0.993412,0.8807,expert_1,54.8,,unknown
+R0169,IMG_1667_JPG_jpg.rf.2f5e37a66eebe53d6b33c10d3a100d60.jpg,White spot,0.993412,0.8807,expert_2,64.0,,unknown
+R0170,IMG_1615_JPG_jpg.rf.ee0262102057c9433bffc25bb8872b86.jpg,White spot,0.995419,0.7097,expert_1,25.5,,unknown
+R0170,IMG_1615_JPG_jpg.rf.ee0262102057c9433bffc25bb8872b86.jpg,White spot,0.995419,0.7097,expert_2,44.4,,unknown
+R0171,IMG_1682_JPG_jpg.rf.01999ab8b5b4cdf31f3798d1e245559d.jpg,White spot,0.827225,0.8105,expert_1,67.7,,unknown
+R0171,IMG_1682_JPG_jpg.rf.01999ab8b5b4cdf31f3798d1e245559d.jpg,White spot,0.827225,0.8105,expert_2,69.7,,unknown
+R0172,IMG_1732_JPG_jpg.rf.c95d40f61319744cfa8bcf9ca23d8141.jpg,White spot,0.928782,0.8934,expert_1,54.0,,unknown
+R0172,IMG_1732_JPG_jpg.rf.c95d40f61319744cfa8bcf9ca23d8141.jpg,White spot,0.928782,0.8934,expert_2,74.8,,unknown
+R0173,IMG_2018_JPG_jpg.rf.4ff42a38b981846f7ef832c6ddeb3729.jpg,Black rot,0.998759,0.2512,expert_1,31.9,,unknown
+R0173,IMG_2018_JPG_jpg.rf.4ff42a38b981846f7ef832c6ddeb3729.jpg,Black rot,0.998759,0.2512,expert_2,77.9,,unknown
+R0174,IMG_1923_JPG_jpg.rf.b5303f309772d78e401135c358cfca51.jpg,Red Spider,0.999966,0.681,expert_1,23.3,,unknown
+R0174,IMG_1923_JPG_jpg.rf.b5303f309772d78e401135c358cfca51.jpg,Red Spider,0.999966,0.681,expert_2,59.7,,uncertain
+R0175,IMG_1610_JPG_jpg.rf.8c22d2548db0c98d097cf6e107e744cc.jpg,Red Spider,0.99999,0.3952,expert_1,85.1,,known
+R0175,IMG_1610_JPG_jpg.rf.8c22d2548db0c98d097cf6e107e744cc.jpg,Red Spider,0.99999,0.3952,expert_2,62.1,,unknown
+R0176,IMG_0796_JPG_jpg.rf.49f7dce212da8f8e5a9df495222a5443.jpg,Red Spider,1.0,0.7952,expert_1,87.0,,unknown
+R0176,IMG_0796_JPG_jpg.rf.49f7dce212da8f8e5a9df495222a5443.jpg,Red Spider,1.0,0.7952,expert_2,63.8,,unknown
+R0177,IMG_1763_JPG_jpg.rf.4ee8062449e7225a61b02c533dac1adf.jpg,Black rot,0.999774,0.2648,expert_1,78.7,,unknown
+R0177,IMG_1763_JPG_jpg.rf.4ee8062449e7225a61b02c533dac1adf.jpg,Black rot,0.999774,0.2648,expert_2,57.4,,unknown
+R0178,IMG_1752_JPG_jpg.rf.d3a94d4363453fdc8c6c10aaf35b86e0.jpg,White spot,0.838545,0.8339,expert_1,87.5,,unknown
+R0178,IMG_1752_JPG_jpg.rf.d3a94d4363453fdc8c6c10aaf35b86e0.jpg,White spot,0.838545,0.8339,expert_2,43.8,,unknown
+R0179,IMG_1834_JPG_jpg.rf.e725f4f14b9046c4a32ed84d560e5d1a.jpg,White spot,0.846,0.836,expert_1,55.9,,unknown
+R0179,IMG_1834_JPG_jpg.rf.e725f4f14b9046c4a32ed84d560e5d1a.jpg,White spot,0.846,0.836,expert_2,46.6,,unknown
+R0180,IMG_1912_JPG_jpg.rf.47731fc1240cb5130085b2df9baa3fe4.jpg,Red Spider,0.995086,0.7794,expert_1,50.7,,known
+R0180,IMG_1912_JPG_jpg.rf.47731fc1240cb5130085b2df9baa3fe4.jpg,Red Spider,0.995086,0.7794,expert_2,25.8,,unknown
+R0181,IMG_1725_JPG_jpg.rf.7a64646e0ad2fa8f127b7c001aac0a76.jpg,White spot,0.997388,0.6627,expert_1,63.4,,known
+R0181,IMG_1725_JPG_jpg.rf.7a64646e0ad2fa8f127b7c001aac0a76.jpg,White spot,0.997388,0.6627,expert_2,77.8,,unknown
+R0182,IMG_2759_JPG_jpg.rf.d0050ad3703ba650ecfc9d9464416659.jpg,White spot,0.997385,0.8562,expert_1,31.3,,uncertain
+R0182,IMG_2759_JPG_jpg.rf.d0050ad3703ba650ecfc9d9464416659.jpg,White spot,0.997385,0.8562,expert_2,32.7,,unknown
+R0183,IMG_2823_JPG_jpg.rf.6f17f03a6051eb8c67c9a51c0b3a681c.jpg,White spot,0.995096,0.8104,expert_1,42.7,,unknown
+R0183,IMG_2823_JPG_jpg.rf.6f17f03a6051eb8c67c9a51c0b3a681c.jpg,White spot,0.995096,0.8104,expert_2,79.1,,known
+R0184,IMG_1718_JPG_jpg.rf.84cd1230594d6955717370227df98ec7.jpg,White spot,0.850066,0.8293,expert_1,82.0,,unknown
+R0184,IMG_1718_JPG_jpg.rf.84cd1230594d6955717370227df98ec7.jpg,White spot,0.850066,0.8293,expert_2,31.4,,unknown
+R0185,IMG_2421_JPG_jpg.rf.3e7e2a65a678a387dcbd0da8340eedee.jpg,Tea Mosquito bug,0.962003,0.7279,expert_1,58.1,,unknown
+R0185,IMG_2421_JPG_jpg.rf.3e7e2a65a678a387dcbd0da8340eedee.jpg,Tea Mosquito bug,0.962003,0.7279,expert_2,26.6,,unknown
+R0186,IMG_1775_JPG_jpg.rf.635c2c39b1917e989a23ac54c400f265.jpg,White spot,0.984855,0.5858,expert_1,39.3,,unknown
+R0186,IMG_1775_JPG_jpg.rf.635c2c39b1917e989a23ac54c400f265.jpg,White spot,0.984855,0.5858,expert_2,35.9,,unknown
+R0187,IMG_0837_JPG_jpg.rf.fffed2660badcb9d9ccf013cb62b4876.jpg,Brown blight,1.0,0.7508,expert_1,64.2,,unknown
+R0187,IMG_0837_JPG_jpg.rf.fffed2660badcb9d9ccf013cb62b4876.jpg,Brown blight,1.0,0.7508,expert_2,85.1,,unknown
+R0188,IMG_1888_JPG_jpg.rf.f7fa43a28a7b2ad7dd6fb01cfff023a6.jpg,Red Spider,0.953292,0.8013,expert_1,27.6,,unknown
+R0188,IMG_1888_JPG_jpg.rf.f7fa43a28a7b2ad7dd6fb01cfff023a6.jpg,Red Spider,0.953292,0.8013,expert_2,44.7,,unknown
+R0189,IMG_0833_JPG_jpg.rf.b38b77adbfc2a531c080d1ef38f55805.jpg,White spot,0.987857,0.5248,expert_1,41.0,,unknown
+R0189,IMG_0833_JPG_jpg.rf.b38b77adbfc2a531c080d1ef38f55805.jpg,White spot,0.987857,0.5248,expert_2,22.4,,unknown
+R0190,IMG_1727_JPG_jpg.rf.8bee3ff3529ab28ee3bfc7ad559aeffc.jpg,Red Spider,0.897341,0.7184,expert_1,79.0,,unknown
+R0190,IMG_1727_JPG_jpg.rf.8bee3ff3529ab28ee3bfc7ad559aeffc.jpg,Red Spider,0.897341,0.7184,expert_2,51.5,,unknown
+R0191,IMG_1900_JPG_jpg.rf.4d81d4cf7d267e2ba28ee0651952490b.jpg,Red Spider,0.943617,0.5741,expert_1,33.2,,uncertain
+R0191,IMG_1900_JPG_jpg.rf.4d81d4cf7d267e2ba28ee0651952490b.jpg,Red Spider,0.943617,0.5741,expert_2,56.5,,unknown
+R0192,IMG_1945_JPG_jpg.rf.2f42154e0beb3628d01ed9bd889d5298.jpg,Red Spider,0.999997,0.721,expert_1,65.8,,unknown
+R0192,IMG_1945_JPG_jpg.rf.2f42154e0beb3628d01ed9bd889d5298.jpg,Red Spider,0.999997,0.721,expert_2,22.7,,unknown
+R0193,IMG_2961_JPG_jpg.rf.ed9d5b1e45e904a1011df546fcded7f1.jpg,White spot,0.977607,0.8905,expert_1,40.4,,unknown
+R0193,IMG_2961_JPG_jpg.rf.ed9d5b1e45e904a1011df546fcded7f1.jpg,White spot,0.977607,0.8905,expert_2,84.9,,unknown
+R0194,IMG_1857_JPG_jpg.rf.73540238d55b46a47704bb9ecda88b4d.jpg,White spot,0.750233,0.8736,expert_1,21.5,,unknown
+R0194,IMG_1857_JPG_jpg.rf.73540238d55b46a47704bb9ecda88b4d.jpg,White spot,0.750233,0.8736,expert_2,49.9,,unknown
+R0195,IMG_2944_JPG_jpg.rf.eeecc61cada99367c211d19d72cc4b0d.jpg,White spot,0.892352,0.8881,expert_1,66.0,,unknown
+R0195,IMG_2944_JPG_jpg.rf.eeecc61cada99367c211d19d72cc4b0d.jpg,White spot,0.892352,0.8881,expert_2,82.0,,unknown
+R0196,IMG_2421_JPG_jpg.rf.8bd9172d95899e2fa8ec9032e3132b89.jpg,Tea Mosquito bug,0.962003,0.7279,expert_1,62.5,,known
+R0196,IMG_2421_JPG_jpg.rf.8bd9172d95899e2fa8ec9032e3132b89.jpg,Tea Mosquito bug,0.962003,0.7279,expert_2,51.1,,known
+R0197,IMG_1910_JPG_jpg.rf.594346fab90a48c857b3e10195fcc295.jpg,White spot,0.990781,0.6476,expert_1,81.8,,unknown
+R0197,IMG_1910_JPG_jpg.rf.594346fab90a48c857b3e10195fcc295.jpg,White spot,0.990781,0.6476,expert_2,39.5,,unknown
+R0198,IMG_1961_JPG_jpg.rf.7174ffe0f5e64cdb568b3b2ca97aae30.jpg,Tea Mosquito bug,0.996708,0.8259,expert_1,37.8,,unknown
+R0198,IMG_1961_JPG_jpg.rf.7174ffe0f5e64cdb568b3b2ca97aae30.jpg,Tea Mosquito bug,0.996708,0.8259,expert_2,25.5,,unknown
+R0199,IMG_0838_JPG_jpg.rf.4e7e36ef5209d464b7b5ac75353a243f.jpg,White spot,1.0,0.6161,expert_1,50.8,,unknown
+R0199,IMG_0838_JPG_jpg.rf.4e7e36ef5209d464b7b5ac75353a243f.jpg,White spot,1.0,0.6161,expert_2,40.1,,unknown
+R0200,IMG_2820_JPG_jpg.rf.0b489f834d1194c736a126c6a41199a9.jpg,White spot,0.973555,0.8783,expert_1,50.2,,known
+R0200,IMG_2820_JPG_jpg.rf.0b489f834d1194c736a126c6a41199a9.jpg,White spot,0.973555,0.8783,expert_2,42.5,,unknown

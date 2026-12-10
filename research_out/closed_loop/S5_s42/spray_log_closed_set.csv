@@ -1,0 +1,7 @@
+﻿frame,image,pred_class,action,cost,wrong,frame_unknown
+1,IMG_0152_JPG_jpg.rf.d40ba4a3174ddb58c215ca5a0ef2fe38.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+415,IMG_1360_JPG_jpg.rf.c660f8c66eafe6f3c3629995eb1576a0.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+775,IMG_2143_JPG_jpg.rf.d3127a2f6a1e99fec0c17d769f7bb05a.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+1135,IMG_0449_JPG_jpg.rf.f7403d67d68dd3604b57566a6a34c1c4.jpg,Tea Mosquito bug,insecticide,5.0,True,True
+1495,IMG_0195_JPG_jpg.rf.15d43efdaea319e7ba109d16eea72a96.jpg,Tea Mosquito bug,insecticide,5.0,True,True
+1856,IMG_0741_JPG_jpg.rf.12460785936bf682757d273abdcf7aa5.jpg,Tea Mosquito bug,insecticide,5.0,True,True

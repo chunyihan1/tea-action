@@ -1,0 +1,11 @@
+﻿frame,image,pred_class,action,cost,wrong,frame_unknown
+1,IMG_0190_JPG_jpg.rf.38b04429b3bfa98701942be515fd8a55.jpg,Red Spider,acaricide,0.0,False,False
+361,IMG_1192_JPG_jpg.rf.68b343583f004fc34e3e5e54e086b073.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+721,IMG_2611_JPG_jpg.rf.9245d738a752a91690f2a54b01814454.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+1147,IMG_1855_JPG_jpg.rf.47f77eea7b4a281d7e58eb9418398caa.jpg,White spot,fungicide,4.0,True,True
+1508,IMG_0884_JPG_jpg.rf.f0c58db2e23bb12801bd753811d0123d.jpg,White spot,fungicide,4.0,True,True
+1885,IMG_1830_JPG_jpg.rf.03efc1860261e9e4e3efc4a96ddfead5.jpg,White spot,fungicide,4.0,True,True
+5074,IMG_1829_JPG_jpg.rf.272803008434f46340fffc90803e3a8d.jpg,White spot,fungicide,4.0,True,True
+5461,IMG_1880_JPG_jpg.rf.0bbcc6c04ef6fdb8b723d078ca0e24cf.jpg,White spot,fungicide,4.0,True,True
+6253,IMG_1984_JPG_jpg.rf.125c361c29b910955177c60c6d9b2802.jpg,White spot,fungicide,4.0,True,True
+7588,IMG_2962_JPG_jpg.rf.182a18cfb2f2fe6d6f777e60ed4a5a02.jpg,Tea Mosquito bug,insecticide,5.0,True,True

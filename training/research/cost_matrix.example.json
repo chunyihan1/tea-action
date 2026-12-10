@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "note": "示例代价矩阵：代价单位=一次人工复核。模板值仅用于跑通流程，论文必须换成 2-3 位植保专家打分，并报告 Cohen's kappa 与敏感性分析。",
+  "review_cost": 1.0,
+  "undetected_cost": 0.0,
+  "default_cost": 3.0,
+  "classes": {
+    "Healthy": {
+      "cost": 1.0,
+      "action": "none",
+      "note": "把未知判成健康：不喷药，不会造成农药误用，但会错过防治窗口"
+    },
+    "Black rot": {
+      "cost": 4.0,
+      "action": "fungicide",
+      "note": "真菌病害；对未知病害按杀菌剂处理，可能无效并诱发抗药性"
+    },
+    "Brown blight": {
+      "cost": 4.0,
+      "action": "fungicide",
+      "note": "真菌病害；同上"
+    },
+    "Leaf rust": {
+      "cost": 4.0,
+      "action": "fungicide",
+      "note": "真菌病害；同上"
+    },
+    "White spot": {
+      "cost": 4.0,
+      "action": "fungicide",
+      "note": "真菌病害；同上"
+    },
+    "Red Spider": {
+      "cost": 5.0,
+      "action": "acaricide",
+      "note": "螨害；若真实未知是病害，喷杀螨剂基本无效，且可能杀伤天敌"
+    },
+    "Tea Mosquito bug": {
+      "cost": 5.0,
+      "action": "insecticide",
+      "note": "虫害；误用杀虫剂防治真菌病害会破坏天敌群落并增加农残"
+    },
+    "disease": {
+      "cost": 3.5,
+      "action": "generic",
+      "note": "数据集的泛化类别，处置不确定，按中等代价处理"
+    }
+  }
+}

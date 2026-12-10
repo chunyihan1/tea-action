@@ -1,0 +1,523 @@
+{
+  "generated_at": "2026-12-10T15:48:34",
+  "plot": {
+    "id": "P02",
+    "name": "安溪铁观音产区示例地块",
+    "lat": 25.06,
+    "lon": 118.19,
+    "elevation_m": 480,
+    "tea_variety": "铁观音",
+    "area_mu": 8.5
+  },
+  "weather": {
+    "source": "cache",
+    "daily": [
+      {
+        "date": "2026-12-10",
+        "t_mean": 19.4,
+        "rh_mean": 85.6,
+        "wet_hours": 10,
+        "precip_sum": 1.0,
+        "drivers": {
+          "blister_blight": {
+            "suit": 0.6113,
+            "t_factor": 1.0,
+            "rh_factor": 0.707,
+            "wet_factor": 1.0,
+            "rain_factor": 0.1
+          },
+          "anthracnose": {
+            "suit": 0.3027,
+            "t_factor": 0.35,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.1
+          },
+          "white_spot": {
+            "suit": 0.865,
+            "t_factor": 1.0,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.1
+          },
+          "leaf_rust": {
+            "suit": 0.7612,
+            "t_factor": 0.88,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.1
+          },
+          "red_spider": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.1
+          },
+          "mosquito_bug": {
+            "suit": 0.7155,
+            "t_factor": 0.88,
+            "rh_factor": 0.94,
+            "wet_factor": 1.0,
+            "rain_factor": 0.1
+          }
+        },
+        "disease_suit": 0.865,
+        "pest_suit": 0.7155
+      },
+      {
+        "date": "2026-12-11",
+        "t_mean": 15.8,
+        "rh_mean": 92.3,
+        "wet_hours": 18,
+        "precip_sum": 15.3,
+        "drivers": {
+          "blister_blight": {
+            "suit": 1.0,
+            "t_factor": 1.0,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 1.0
+          },
+          "anthracnose": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 1.0
+          },
+          "white_spot": {
+            "suit": 0.56,
+            "t_factor": 0.56,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 1.0
+          },
+          "leaf_rust": {
+            "suit": 0.16,
+            "t_factor": 0.16,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 1.0
+          },
+          "red_spider": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.0,
+            "wet_factor": 1.0,
+            "rain_factor": 1.0
+          },
+          "mosquito_bug": {
+            "suit": 0.0432,
+            "t_factor": 0.16,
+            "rh_factor": 0.27,
+            "wet_factor": 1.0,
+            "rain_factor": 1.0
+          }
+        },
+        "disease_suit": 1.0,
+        "pest_suit": 0.0432
+      },
+      {
+        "date": "2026-12-12",
+        "t_mean": 17.3,
+        "rh_mean": 86.7,
+        "wet_hours": 15,
+        "precip_sum": 3.1,
+        "drivers": {
+          "blister_blight": {
+            "suit": 0.6993,
+            "t_factor": 1.0,
+            "rh_factor": 0.78,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "anthracnose": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "white_spot": {
+            "suit": 0.771,
+            "t_factor": 0.86,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "leaf_rust": {
+            "suit": 0.4124,
+            "t_factor": 0.46,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "red_spider": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "mosquito_bug": {
+            "suit": 0.3423,
+            "t_factor": 0.46,
+            "rh_factor": 0.83,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          }
+        },
+        "disease_suit": 0.771,
+        "pest_suit": 0.3423
+      },
+      {
+        "date": "2026-12-13",
+        "t_mean": 19.7,
+        "rh_mean": 90.5,
+        "wet_hours": 17,
+        "precip_sum": 3.1,
+        "drivers": {
+          "blister_blight": {
+            "suit": 0.8965,
+            "t_factor": 1.0,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "anthracnose": {
+            "suit": 0.381,
+            "t_factor": 0.425,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "white_spot": {
+            "suit": 0.8965,
+            "t_factor": 1.0,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "leaf_rust": {
+            "suit": 0.8427,
+            "t_factor": 0.94,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "red_spider": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          },
+          "mosquito_bug": {
+            "suit": 0.3792,
+            "t_factor": 0.94,
+            "rh_factor": 0.45,
+            "wet_factor": 1.0,
+            "rain_factor": 0.31
+          }
+        },
+        "disease_suit": 0.8965,
+        "pest_suit": 0.3792
+      },
+      {
+        "date": "2026-12-14",
+        "t_mean": 18.6,
+        "rh_mean": 87.9,
+        "wet_hours": 16,
+        "precip_sum": 1.1,
+        "drivers": {
+          "blister_blight": {
+            "suit": 0.7452,
+            "t_factor": 1.0,
+            "rh_factor": 0.86,
+            "wet_factor": 1.0,
+            "rain_factor": 0.11
+          },
+          "anthracnose": {
+            "suit": 0.13,
+            "t_factor": 0.15,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.11
+          },
+          "white_spot": {
+            "suit": 0.8665,
+            "t_factor": 1.0,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.11
+          },
+          "leaf_rust": {
+            "suit": 0.6239,
+            "t_factor": 0.72,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.11
+          },
+          "red_spider": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.11
+          },
+          "mosquito_bug": {
+            "suit": 0.443,
+            "t_factor": 0.72,
+            "rh_factor": 0.71,
+            "wet_factor": 1.0,
+            "rain_factor": 0.11
+          }
+        },
+        "disease_suit": 0.8665,
+        "pest_suit": 0.443
+      },
+      {
+        "date": "2026-12-15",
+        "t_mean": 16.6,
+        "rh_mean": 75.5,
+        "wet_hours": 4,
+        "precip_sum": 0.0,
+        "drivers": {
+          "blister_blight": {
+            "suit": 0.0,
+            "t_factor": 1.0,
+            "rh_factor": 0.033,
+            "wet_factor": 0.0,
+            "rain_factor": 0.0
+          },
+          "anthracnose": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.367,
+            "wet_factor": 1.0,
+            "rain_factor": 0.0
+          },
+          "white_spot": {
+            "suit": 0.2244,
+            "t_factor": 0.72,
+            "rh_factor": 0.367,
+            "wet_factor": 1.0,
+            "rain_factor": 0.0
+          },
+          "leaf_rust": {
+            "suit": 0.0997,
+            "t_factor": 0.32,
+            "rh_factor": 0.367,
+            "wet_factor": 1.0,
+            "rain_factor": 0.0
+          },
+          "red_spider": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.18,
+            "wet_factor": 1.0,
+            "rain_factor": 0.0
+          },
+          "mosquito_bug": {
+            "suit": 0.272,
+            "t_factor": 0.32,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.0
+          }
+        },
+        "disease_suit": 0.2244,
+        "pest_suit": 0.272
+      },
+      {
+        "date": "2026-12-16",
+        "t_mean": 18.0,
+        "rh_mean": 83.0,
+        "wet_hours": 12,
+        "precip_sum": 1.5,
+        "drivers": {
+          "blister_blight": {
+            "suit": 0.4653,
+            "t_factor": 1.0,
+            "rh_factor": 0.533,
+            "wet_factor": 1.0,
+            "rain_factor": 0.15
+          },
+          "anthracnose": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.867,
+            "wet_factor": 1.0,
+            "rain_factor": 0.15
+          },
+          "white_spot": {
+            "suit": 0.7562,
+            "t_factor": 1.0,
+            "rh_factor": 0.867,
+            "wet_factor": 1.0,
+            "rain_factor": 0.15
+          },
+          "leaf_rust": {
+            "suit": 0.4537,
+            "t_factor": 0.6,
+            "rh_factor": 0.867,
+            "wet_factor": 1.0,
+            "rain_factor": 0.15
+          },
+          "red_spider": {
+            "suit": 0.0,
+            "t_factor": 0.0,
+            "rh_factor": 0.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.15
+          },
+          "mosquito_bug": {
+            "suit": 0.5235,
+            "t_factor": 0.6,
+            "rh_factor": 1.0,
+            "wet_factor": 1.0,
+            "rain_factor": 0.15
+          }
+        },
+        "disease_suit": 0.7562,
+        "pest_suit": 0.5235
+      }
+    ],
+    "peak": {
+      "disease_peak": 1.0,
+      "pest_peak": 0.7155,
+      "peak_date": "2026-12-11",
+      "peak_driver": [
+        "茶饼病(1.00)",
+        "白斑病/白星病(0.56)",
+        "叶锈病(0.16)"
+      ],
+      "trend": -0.1928
+    },
+    "history_days": 7
+  },
+  "visual": {
+    "images": [
+      {
+        "image": "training\\datasets\\figshare\\images\\test\\test_08044.jpg",
+        "visual_risk": 0.2692,
+        "msp": 0.5234,
+        "top_conf": 0.6745,
+        "rejected": false,
+        "dominant_class": "Red Spider",
+        "dominant_driver": "red_spider",
+        "class_scores": {
+          "Red Spider": 0.2692
+        },
+        "n_boxes": 2
+      },
+      {
+        "image": "training\\datasets\\figshare\\images\\test\\test_08045.jpg",
+        "visual_risk": 0.4114,
+        "msp": 0.9002,
+        "top_conf": 0.9002,
+        "rejected": false,
+        "dominant_class": "Tea Mosquito bug",
+        "dominant_driver": "mosquito_bug",
+        "class_scores": {
+          "Tea Mosquito bug": 0.4114
+        },
+        "n_boxes": 1
+      },
+      {
+        "image": "training\\datasets\\figshare\\images\\test\\test_08046.jpg",
+        "visual_risk": 0.3892,
+        "msp": 0.902,
+        "top_conf": 0.902,
+        "rejected": false,
+        "dominant_class": "Tea Mosquito bug",
+        "dominant_driver": "mosquito_bug",
+        "class_scores": {
+          "Tea Mosquito bug": 0.3892
+        },
+        "n_boxes": 1
+      },
+      {
+        "image": "training\\datasets\\figshare\\images\\test\\test_08047.jpg",
+        "visual_risk": 0.5325,
+        "msp": 0.7479,
+        "top_conf": 0.8844,
+        "rejected": false,
+        "dominant_class": "Red Spider",
+        "dominant_driver": "red_spider",
+        "class_scores": {
+          "Red Spider": 0.5325
+        },
+        "n_boxes": 2
+      },
+      {
+        "image": "training\\datasets\\figshare\\images\\test\\test_08048.jpg",
+        "visual_risk": 0.4695,
+        "msp": 0.8932,
+        "top_conf": 0.9138,
+        "rejected": false,
+        "dominant_class": "Tea Mosquito bug",
+        "dominant_driver": "mosquito_bug",
+        "class_scores": {
+          "Tea Mosquito bug": 0.4695
+        },
+        "n_boxes": 2
+      }
+    ],
+    "n_images": 5,
+    "visual_risk": 0.854,
+    "dominant_class": "Red Spider",
+    "dominant_driver": "mosquito_bug",
+    "reject_ratio": 0.0,
+    "median_msp": 0.8932
+  },
+  "fusion": {
+    "risk": 0.8027,
+    "mode": "confirm",
+    "kind": "pest",
+    "visual_risk": 0.854,
+    "suitability": 0.7155,
+    "driver": "mosquito_bug",
+    "r_confirm": 0.8027,
+    "r_prevent": 0.5009,
+    "weights": {
+      "visual": 0.65,
+      "weather": 0.35
+    },
+    "trend": -0.1928,
+    "peak_date": "2026-12-11",
+    "peak_drivers": [
+      "茶饼病(1.00)",
+      "白斑病/白星病(0.56)",
+      "叶锈病(0.16)"
+    ]
+  },
+  "alert": {
+    "level": "红色",
+    "urgency": "紧急",
+    "risk": 0.8027,
+    "mode": "confirm",
+    "reasons": [
+      "融合风险 R=0.80 → 基础等级 红色"
+    ],
+    "is_ceiling_applied": false
+  },
+  "decision": {
+    "action": "review",
+    "sla_hours": 6,
+    "auto_conclusion": false,
+    "reasons": [
+      "红色预警：必须人工确诊后处置"
+    ],
+    "text": "立即人工确诊并上报；优先农业措施（清沟排水、疏枝通风、摘除病叶并带出园区），必要时由植保员按当地登记用药方案处置。",
+    "r_direct_threshold": 0.125
+  },
+  "limits": [
+    "地块经纬度为茶叶主产区示例点，正式使用须替换为真实地块坐标",
+    "检测模型为 figshare 6 类 known 模型（S1_s42），不含 Leaf rust 与 disease 泛化类",
+    "拒识判据用 top1 置信度均值（MSP 简化代理），论文结论应改用融合打分器",
+    "适宜度阈值为文献通用区间，未做本地区标定，结论应附敏感性分析"
+  ],
+  "wx_error": null
+}

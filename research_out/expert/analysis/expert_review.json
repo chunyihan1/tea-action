@@ -1,0 +1,66 @@
+{
+  "n_ratings": 400,
+  "n_images": 200,
+  "n_reviewers": 2,
+  "reviewers": [
+    "expert_1",
+    "expert_2"
+  ],
+  "label_counts": {
+    "known": 43,
+    "unknown": 343,
+    "uncertain": 14
+  },
+  "n_decided": 386,
+  "rejection_precision": 0.8886,
+  "rejection_precision_ci": [
+    0.8533,
+    0.9162
+  ],
+  "cohen_kappa_mean": 0.1473,
+  "cohen_kappa_min": 0.1473,
+  "cohen_kappa_max": 0.1473,
+  "n_pairs": 1,
+  "fleiss_kappa": 0.1465,
+  "avg_review_seconds": 53.29,
+  "median_review_seconds": 52.4,
+  "review_minutes_per_1000": 888.1,
+  "by_pred_class": [
+    {
+      "pred_class": "Black rot",
+      "unknown": 37,
+      "known": 3,
+      "unknown_share": 0.925
+    },
+    {
+      "pred_class": "Brown blight",
+      "unknown": 10,
+      "known": 0,
+      "unknown_share": 1.0
+    },
+    {
+      "pred_class": "Healthy",
+      "unknown": 5,
+      "known": 3,
+      "unknown_share": 0.625
+    },
+    {
+      "pred_class": "Red Spider",
+      "unknown": 51,
+      "known": 7,
+      "unknown_share": 0.8793
+    },
+    {
+      "pred_class": "Tea Mosquito bug",
+      "unknown": 34,
+      "known": 11,
+      "unknown_share": 0.7556
+    },
+    {
+      "pred_class": "White spot",
+      "unknown": 206,
+      "known": 19,
+      "unknown_share": 0.9156
+    }
+  ]
+}

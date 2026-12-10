@@ -1,0 +1,3 @@
+﻿frame,image,pred_class,action,cost,wrong,frame_unknown
+1,k0_20211226_101742_jpg_rf_4e1e4b319875d029fc4664db191ef4ec_5fe227.jpg,Algal Leaf Spot,unknown,0.0,False,False
+538,k3_20211205_160940_jpg_rf_6d2d7b9b0b5d9afd36c00353fd3d41e0_78331e.jpg,Tea Mosquito bug,insecticide,0.0,False,False

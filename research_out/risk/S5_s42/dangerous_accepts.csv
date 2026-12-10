@@ -1,0 +1,19 @@
+﻿image,pred_class,pred_action,cost,conf,score
+IMG_0737_JPG_jpg.rf.377cb289ff6263c8fe6e95f0d922eb02.jpg,Tea Mosquito bug,insecticide,5.0,0.8378,0.474683
+IMG_0737_JPG_jpg.rf.abca4a4fd4c46f589f36a422a370fe89.jpg,Tea Mosquito bug,insecticide,5.0,0.8378,0.474683
+IMG_0737_JPG_jpg.rf.cb2ab5d5c796e8e88c5003eb76d2b06e.jpg,Tea Mosquito bug,insecticide,5.0,0.8378,0.474683
+IMG_0734_JPG_jpg.rf.03f1947b2d01f96492384e4899b5f461.jpg,Tea Mosquito bug,insecticide,5.0,0.8609,0.473659
+IMG_0734_JPG_jpg.rf.2df99cb08f376874219232e01007f847.jpg,Tea Mosquito bug,insecticide,5.0,0.8609,0.473659
+IMG_0734_JPG_jpg.rf.f0b29f5c3f9b4186c38cb62f7aeb2348.jpg,Tea Mosquito bug,insecticide,5.0,0.8609,0.473659
+IMG_0762_JPG_jpg.rf.0774d5fc52f1506d184805d52e13f60b.jpg,Tea Mosquito bug,insecticide,5.0,0.8198,0.439005
+IMG_0762_JPG_jpg.rf.30e43082f3d42729c6b81cc40817deac.jpg,Tea Mosquito bug,insecticide,5.0,0.8198,0.439005
+IMG_0762_JPG_jpg.rf.a684b7d6db57525d763d5ca557ba6d05.jpg,Tea Mosquito bug,insecticide,5.0,0.8198,0.439005
+IMG_0741_JPG_jpg.rf.12460785936bf682757d273abdcf7aa5.jpg,Tea Mosquito bug,insecticide,5.0,0.8318,0.436344
+IMG_0741_JPG_jpg.rf.2e7547ec8a687256021896dbd905ce55.jpg,Tea Mosquito bug,insecticide,5.0,0.8318,0.436344
+IMG_0741_JPG_jpg.rf.f7930517c33862d92e5042e118315da0.jpg,Tea Mosquito bug,insecticide,5.0,0.8318,0.436344
+IMG_0756_JPG_jpg.rf.87c66edd9da88391c66e87e57c80c7b1.jpg,Tea Mosquito bug,insecticide,5.0,0.8327,0.421563
+IMG_0756_JPG_jpg.rf.b31a93c48c73c3e38eda6e27442293fc.jpg,Tea Mosquito bug,insecticide,5.0,0.8327,0.421563
+IMG_0756_JPG_jpg.rf.c25377c60757a623d1dc74272bf052fa.jpg,Tea Mosquito bug,insecticide,5.0,0.8327,0.421563
+IMG_0742_JPG_jpg.rf.1f2da9c00029d7491313741e2a7205d8.jpg,Tea Mosquito bug,insecticide,5.0,0.828,0.409479
+IMG_0742_JPG_jpg.rf.ba54b722924e3458b0312d1dd04cb41e.jpg,Tea Mosquito bug,insecticide,5.0,0.828,0.409479
+IMG_0742_JPG_jpg.rf.f88a98cc2ff781d7a20ebcc6585ced88.jpg,Tea Mosquito bug,insecticide,5.0,0.828,0.409479

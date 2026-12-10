@@ -1,0 +1,126 @@
+{
+  "plot": "P02",
+  "weather_source": "cache",
+  "window": 3,
+  "visual": {
+    "visual_risk": 0.72,
+    "dominant_driver": "anthracnose",
+    "n_images": 1,
+    "reject_ratio": 0.0,
+    "median_msp": 0.8
+  },
+  "series": [
+    {
+      "date": "2026-12-10",
+      "lead_days": 0,
+      "suitability": 1.0,
+      "risk": 0.8077,
+      "level": "红色",
+      "mode": "confirm",
+      "kind": "disease",
+      "r_confirm": 0.8077,
+      "r_floor": 0.396,
+      "r_prevent": 0.65,
+      "peak_date": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "lead_days": 1,
+      "suitability": 1.0,
+      "risk": 0.8077,
+      "level": "红色",
+      "mode": "confirm",
+      "kind": "disease",
+      "r_confirm": 0.8077,
+      "r_floor": 0.396,
+      "r_prevent": 0.65,
+      "peak_date": "2026-12-11"
+    },
+    {
+      "date": "2026-12-12",
+      "lead_days": 2,
+      "suitability": 0.8965,
+      "risk": 0.7774,
+      "level": "红色",
+      "mode": "confirm",
+      "kind": "disease",
+      "r_confirm": 0.7774,
+      "r_floor": 0.396,
+      "r_prevent": 0.5827,
+      "peak_date": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "lead_days": 3,
+      "suitability": 0.8965,
+      "risk": 0.7774,
+      "level": "红色",
+      "mode": "confirm",
+      "kind": "disease",
+      "r_confirm": 0.7774,
+      "r_floor": 0.396,
+      "r_prevent": 0.5827,
+      "peak_date": "2026-12-13"
+    },
+    {
+      "date": "2026-12-14",
+      "lead_days": 4,
+      "suitability": 0.8665,
+      "risk": 0.7682,
+      "level": "红色",
+      "mode": "confirm",
+      "kind": "disease",
+      "r_confirm": 0.7682,
+      "r_floor": 0.396,
+      "r_prevent": 0.5632,
+      "peak_date": "2026-12-14"
+    },
+    {
+      "date": "2026-12-15",
+      "lead_days": 5,
+      "suitability": 0.7562,
+      "risk": 0.7325,
+      "level": "红色",
+      "mode": "confirm",
+      "kind": "disease",
+      "r_confirm": 0.7325,
+      "r_floor": 0.396,
+      "r_prevent": 0.4915,
+      "peak_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "lead_days": 6,
+      "suitability": 0.7562,
+      "risk": 0.7325,
+      "level": "红色",
+      "mode": "confirm",
+      "kind": "disease",
+      "r_confirm": 0.7325,
+      "r_floor": 0.396,
+      "r_prevent": 0.4915,
+      "peak_date": "2026-12-16"
+    }
+  ],
+  "summary": {
+    "peak": {
+      "date": "2026-12-10",
+      "risk": 0.8077,
+      "level": "红色"
+    },
+    "first_orange": {
+      "date": "2026-12-10",
+      "lead_days": 0,
+      "level": "红色",
+      "risk": 0.8077
+    },
+    "first_red": {
+      "date": "2026-12-10",
+      "lead_days": 0,
+      "level": "红色",
+      "risk": 0.8077
+    },
+    "transitions": []
+  },
+  "note": "滑窗峰值自带 1~window-1 天前置量，非预测能力；真实提前量见 backtest.py"
+}

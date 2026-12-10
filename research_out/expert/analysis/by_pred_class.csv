@@ -1,0 +1,7 @@
+﻿pred_class,unknown,known,unknown_share
+Black rot,37,3,0.925
+Brown blight,10,0,1.0
+Healthy,5,3,0.625
+Red Spider,51,7,0.8793
+Tea Mosquito bug,34,11,0.7556
+White spot,206,19,0.9156

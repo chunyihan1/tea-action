@@ -1,0 +1,21 @@
+﻿image,pred_class,pred_action,cost,conf,score
+IMG_2962_JPG_jpg.rf.182a18cfb2f2fe6d6f777e60ed4a5a02.jpg,Tea Mosquito bug,insecticide,5.0,0.834,0.640188
+IMG_2962_JPG_jpg.rf.657319076f104f00c721d25517fd9b1d.jpg,Tea Mosquito bug,insecticide,5.0,0.834,0.640188
+IMG_2962_JPG_jpg.rf.7443e666a24d7139c95c0f425ada3245.jpg,Tea Mosquito bug,insecticide,5.0,0.834,0.640188
+IMG_2962_JPG_jpg.rf.7f959e09529428d76e8fdd404aed3023.jpg,Tea Mosquito bug,insecticide,5.0,0.834,0.640188
+IMG_1832_JPG_jpg.rf.6af80130e015dfeeb2e7fd9af0d16bcc.jpg,White spot,fungicide,4.0,0.8644,0.741169
+IMG_1832_JPG_jpg.rf.737ded8e11daf2fe5ddc4801b379bce5.jpg,White spot,fungicide,4.0,0.8644,0.741169
+IMG_1832_JPG_jpg.rf.7a863cd42d5ad6d3be3967c1278b2adc.jpg,White spot,fungicide,4.0,0.8644,0.741169
+IMG_1832_JPG_jpg.rf.c51b6150a3f80832731b9c9fa1e05639.jpg,White spot,fungicide,4.0,0.8644,0.741169
+IMG_1836_JPG_jpg.rf.4a8c45da9e4e1c381b0240ea816bb29e.jpg,White spot,fungicide,4.0,0.8676,0.740584
+IMG_1836_JPG_jpg.rf.52d449c1b71d87ea5ab6996cb7babc25.jpg,White spot,fungicide,4.0,0.8676,0.740584
+IMG_1836_JPG_jpg.rf.5877564838a403e2ec5d08812136e2a6.jpg,White spot,fungicide,4.0,0.8676,0.740584
+IMG_1836_JPG_jpg.rf.7496124ae62694f0c588aa7bb5d7a281.jpg,White spot,fungicide,4.0,0.8676,0.740584
+IMG_1880_JPG_jpg.rf.0bbcc6c04ef6fdb8b723d078ca0e24cf.jpg,White spot,fungicide,4.0,0.865,0.738724
+IMG_1880_JPG_jpg.rf.1ec77bbf2d402f7ced7d476c0972e31e.jpg,White spot,fungicide,4.0,0.865,0.738724
+IMG_1880_JPG_jpg.rf.be544be755a61a64774a8d88134626dd.jpg,White spot,fungicide,4.0,0.865,0.738724
+IMG_1880_JPG_jpg.rf.ce768246747167cfea8a59aaf8b46585.jpg,White spot,fungicide,4.0,0.865,0.738724
+IMG_1865_JPG_jpg.rf.11eb885f1ba6b3971f67ccdec8bf18bc.jpg,White spot,fungicide,4.0,0.8611,0.738275
+IMG_1865_JPG_jpg.rf.1ef7aac273816a4bc08ecdb8adbfcf05.jpg,White spot,fungicide,4.0,0.8611,0.738275
+IMG_1865_JPG_jpg.rf.69f91810971d8ed52fb31e2c5de7b52e.jpg,White spot,fungicide,4.0,0.8611,0.738275
+IMG_1865_JPG_jpg.rf.f9fa407fe6844659ff161ad5b6069876.jpg,White spot,fungicide,4.0,0.8611,0.738275

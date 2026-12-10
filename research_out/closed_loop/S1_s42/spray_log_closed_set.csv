@@ -1,0 +1,22 @@
+﻿frame,image,pred_class,action,cost,wrong,frame_unknown
+1,IMG_0190_JPG_jpg.rf.38b04429b3bfa98701942be515fd8a55.jpg,Red Spider,acaricide,0.0,False,False
+361,IMG_1192_JPG_jpg.rf.68b343583f004fc34e3e5e54e086b073.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+722,IMG_2611_JPG_jpg.rf.9245d738a752a91690f2a54b01814454.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+1084,IMG_1737_JPG_jpg.rf.070d6fd2c99a3284f61ab498aad01cfa.jpg,White spot,fungicide,4.0,True,True
+1445,IMG_0836_JPG_jpg.rf.e23c92ee2598a9abe9318b5cd84f5fc3.jpg,Brown blight,fungicide,4.0,True,True
+1837,IMG_1816_JPG_jpg.rf.04685ce9414e33d4842ff650f9f80c87.jpg,White spot,fungicide,4.0,True,True
+2197,IMG_2040_JPG_jpg.rf.7a1511eccaf77f585206b3891979c447.jpg,Red Spider,acaricide,5.0,True,True
+2558,IMG_0814_JPG_jpg.rf.713a629d75bd67a2af825e1adbdebf01.jpg,Red Spider,acaricide,5.0,True,True
+2918,IMG_0879_JPG_jpg.rf.665773c9f3871ef53e73bb902079a710.jpg,White spot,fungicide,4.0,True,True
+3279,IMG_1648_JPG_jpg.rf.3bc9284870387413947c6645b606faa3.jpg,White spot,fungicide,4.0,True,True
+3649,IMG_1691_JPG_jpg.rf.2159a6c000886f4e13febbe3a58af328.jpg,White spot,fungicide,4.0,True,True
+4027,IMG_1729_JPG_jpg.rf.1772e921b5f42816595ef1eedaff28a8.jpg,White spot,fungicide,4.0,True,True
+4387,IMG_1754_JPG_jpg.rf.243b621671fe3c1f20eca17ce34fe645.jpg,White spot,fungicide,4.0,True,True
+4786,IMG_1794_JPG_jpg.rf.01877ddda47524f16ef1e2597529035d.jpg,White spot,fungicide,4.0,True,True
+5146,IMG_1841_JPG_jpg.rf.4ecd36491ee6d9b03a075205534f5dff.jpg,White spot,fungicide,4.0,True,True
+5507,IMG_1883_JPG_jpg.rf.5624fa79b6692d8efb7519ff04768e51.jpg,White spot,fungicide,4.0,True,True
+5868,IMG_1922_JPG_jpg.rf.c05f007c0738c928d30f2da6f2eb3edf.jpg,Red Spider,acaricide,5.0,True,True
+6241,IMG_1983_JPG_jpg.rf.0196a35e4d8d8df7369ccb53ca0d38f9.jpg,White spot,fungicide,4.0,True,True
+6601,IMG_2044_JPG_jpg.rf.976194b54d8d6fe28e543b48ce374713.jpg,Red Spider,acaricide,5.0,True,True
+6961,IMG_2752_JPG_jpg.rf.b7ccd1f2b7ad8e989c6a1bcab8bb8f68.jpg,White spot,fungicide,4.0,True,True
+7321,IMG_2821_JPG_jpg.rf.907b4b3a9e71eec63c60321a14642a90.jpg,White spot,fungicide,4.0,True,True

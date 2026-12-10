@@ -1,0 +1,217 @@
+{
+  "input": "research_out\\eval\\S5_s42\\scores.csv",
+  "metrics": "research_out/eval/S5_s42/metrics.json",
+  "scorer": "fusion",
+  "cost_matrix": "training\\research\\cost_matrix.example.json",
+  "alpha": 0.1,
+  "delta": 0.05,
+  "bound": "hoeffding",
+  "loss_mode": "binary",
+  "calibration": "in-sample（无独立校准集，仅供调试）",
+  "counts": {
+    "known_boxes": 464,
+    "unknown_gt_boxes": 1022,
+    "unknown_detected_boxes": 443,
+    "known_images": 742,
+    "unknown_images": 605
+  },
+  "selection": {
+    "alpha": 0.1,
+    "delta": 0.05,
+    "bound": "hoeffding",
+    "loss_mode": "binary",
+    "n_unknown_calib": 443,
+    "global": {
+      "tau": 0.474683,
+      "risk": 0.040632,
+      "upper": 0.09878,
+      "n": 443,
+      "feasible": true,
+      "degenerate": false
+    },
+    "tau": 0.474683,
+    "in_sample": true
+  },
+  "operating_point": {
+    "tau": 0.474683,
+    "cost_multiplier": 1.0,
+    "known_boxes": 464,
+    "known_rejected": 96,
+    "known_false_rejection_rate": 0.2069,
+    "known_accept_rate": 0.7931,
+    "unknown_gt_boxes": 1022,
+    "unknown_detected_boxes": 443,
+    "unknown_rejected": 425,
+    "unknown_recall": 0.4159,
+    "unknown_accepted": 18,
+    "misapplication_rate": 0.0176,
+    "risk": 0.017613,
+    "risk_detected": 0.040632,
+    "mean_accepted_severity": 1.0,
+    "dangerous_accepts": 18,
+    "dangerous_accept_rate": 0.017613,
+    "referral_rate": 0.5744,
+    "referral_rate_known": 0.2069,
+    "expected_cost": 611.0,
+    "expected_cost_per_box": 0.673649,
+    "expected_cost_per_1000_unknown": 597.85,
+    "undetected_unknown": 579,
+    "undetected_cost": 0.0
+  },
+  "bootstrap": {
+    "n_boot": 100,
+    "n_images": 726,
+    "confidence": 0.95,
+    "seed": 42,
+    "risk_ci": [
+      0.022063475000000006,
+      0.05821482499999998
+    ],
+    "misapplication_rate_ci": [
+      0.022060000000000003,
+      0.05821249999999998
+    ],
+    "referral_rate_ci": [
+      0.53377,
+      0.61998
+    ],
+    "known_false_rejection_rate_ci": [
+      0.1673425,
+      0.25
+    ]
+  },
+  "crossfit": {
+    "folds": [
+      {
+        "fold": 0,
+        "n_calib": 357,
+        "n_test": 86,
+        "tau": 0.473659,
+        "risk": 0.034884,
+        "misapplication_rate": 0.0349,
+        "covered": true,
+        "degenerate": false
+      },
+      {
+        "fold": 1,
+        "n_calib": 358,
+        "n_test": 85,
+        "tau": 0.439005,
+        "risk": 0.011765,
+        "misapplication_rate": 0.0118,
+        "covered": true,
+        "degenerate": false
+      },
+      {
+        "fold": 2,
+        "n_calib": 354,
+        "n_test": 89,
+        "tau": 0.473659,
+        "risk": 0.044944,
+        "misapplication_rate": 0.0449,
+        "covered": true,
+        "degenerate": false
+      },
+      {
+        "fold": 3,
+        "n_calib": 359,
+        "n_test": 84,
+        "tau": 0.473659,
+        "risk": 0.047619,
+        "misapplication_rate": 0.0476,
+        "covered": true,
+        "degenerate": false
+      },
+      {
+        "fold": 4,
+        "n_calib": 344,
+        "n_test": 99,
+        "tau": 0.439005,
+        "risk": 0.030303,
+        "misapplication_rate": 0.0303,
+        "covered": true,
+        "degenerate": false
+      }
+    ],
+    "n_folds": 5,
+    "fold_coverage": 1.0,
+    "pooled_risk": 0.03386,
+    "loss_mode": "binary",
+    "alpha": 0.1,
+    "delta": 0.05,
+    "bound": "hoeffding",
+    "seed": 42
+  },
+  "cost_ratio_sweep": [
+    {
+      "cost_ratio": 1.0,
+      "tau": 0.363934,
+      "unknown_recall": 0.4335,
+      "misapplication_rate": 0.0,
+      "risk": 0.0,
+      "referral_rate": 0.6009,
+      "referral_rate_known": 0.2198,
+      "expected_cost_per_unknown": 533.27
+    },
+    {
+      "cost_ratio": 2.0,
+      "tau": 0.363934,
+      "unknown_recall": 0.4335,
+      "misapplication_rate": 0.0,
+      "risk": 0.0,
+      "referral_rate": 0.6009,
+      "referral_rate_known": 0.2198,
+      "expected_cost_per_unknown": 533.27
+    },
+    {
+      "cost_ratio": 5.0,
+      "tau": 0.363934,
+      "unknown_recall": 0.4335,
+      "misapplication_rate": 0.0,
+      "risk": 0.0,
+      "referral_rate": 0.6009,
+      "referral_rate_known": 0.2198,
+      "expected_cost_per_unknown": 533.27
+    },
+    {
+      "cost_ratio": 10.0,
+      "tau": 0.363934,
+      "unknown_recall": 0.4335,
+      "misapplication_rate": 0.0,
+      "risk": 0.0,
+      "referral_rate": 0.6009,
+      "referral_rate_known": 0.2198,
+      "expected_cost_per_unknown": 533.27
+    },
+    {
+      "cost_ratio": 20.0,
+      "tau": 0.363934,
+      "unknown_recall": 0.4335,
+      "misapplication_rate": 0.0,
+      "risk": 0.0,
+      "referral_rate": 0.6009,
+      "referral_rate_known": 0.2198,
+      "expected_cost_per_unknown": 533.27
+    },
+    {
+      "cost_ratio": 50.0,
+      "tau": 0.363934,
+      "unknown_recall": 0.4335,
+      "misapplication_rate": 0.0,
+      "risk": 0.0,
+      "referral_rate": 0.6009,
+      "referral_rate_known": 0.2198,
+      "expected_cost_per_unknown": 533.27
+    },
+    {
+      "cost_ratio": 100.0,
+      "tau": 0.363934,
+      "unknown_recall": 0.4335,
+      "misapplication_rate": 0.0,
+      "risk": 0.0,
+      "referral_rate": 0.6009,
+      "referral_rate_known": 0.2198,
+      "expected_cost_per_unknown": 533.27
+    }
+  ]
+}

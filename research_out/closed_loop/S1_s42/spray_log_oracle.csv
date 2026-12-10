@@ -1,0 +1,4 @@
+﻿frame,image,pred_class,action,cost,wrong,frame_unknown
+1,IMG_0190_JPG_jpg.rf.38b04429b3bfa98701942be515fd8a55.jpg,Red Spider,acaricide,0.0,False,False
+361,IMG_1192_JPG_jpg.rf.68b343583f004fc34e3e5e54e086b073.jpg,Tea Mosquito bug,insecticide,0.0,False,False
+722,IMG_2611_JPG_jpg.rf.9245d738a752a91690f2a54b01814454.jpg,Tea Mosquito bug,insecticide,0.0,False,False

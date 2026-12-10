@@ -1,0 +1,21 @@
+﻿image,pred_class,pred_action,cost,conf,score
+u1_image_0_1072_jpg_rf_7e91324ec9c7ce0617d4e7a2b1b4bd92_5046ef.jpg,Brown blight,fungicide,4.0,0.8901,0.107953
+u0_20211225_234622_jpg_rf_d02116377738ad82c95fae2d036d7688_19476a.jpg,Brown blight,fungicide,4.0,0.8922,0.10617
+u1_20211225_224808_jpg_rf_6d181077f0506453d5c3d4d7df4f7838_b156e6.jpg,Brown blight,fungicide,4.0,0.8924,0.105906
+u1_20211225_231053_jpg_rf_d600fd8b1392719145790096b117a649_37cc50.jpg,Brown blight,fungicide,4.0,0.8994,0.105593
+u0_20211226_002957_jpg_rf_8ae3becd66f878f7669eb338e250d3ba_e72fe7.jpg,Brown blight,fungicide,4.0,0.889,0.104892
+u0_20211228_134955_jpg_rf_f72be28ba5fd5c3f737b7df3943ab141_676ea8.jpg,Brown blight,fungicide,4.0,0.9007,0.104883
+u0_20211227_163604_jpg_rf_8b0df98d4ad0b2d939e340b4de484547_8ee928.jpg,Brown blight,fungicide,4.0,0.8924,0.103981
+u0_image_0_2098_jpg_rf_ee95240497706ce19b9dea2cffad0fdc_689e93.jpg,Brown blight,fungicide,4.0,0.8914,0.103537
+u0_20211228_134742_jpg_rf_932b787fa313a3002fdd97c6152ae5c3_242d70.jpg,Brown blight,fungicide,4.0,0.893,0.103345
+u0_20220101_114942_jpg_rf_92d32b4fac4d5311c237bc6e2fdc7a59_836fe7.jpg,Brown blight,fungicide,4.0,0.9085,0.102757
+u0_20211228_134836_jpg_rf_f47983706491bfe11130aad616f39050_560d74.jpg,Brown blight,fungicide,4.0,0.9116,0.102116
+u1_20211225_231033_jpg_rf_5732375a8fb9645f9eaff2df64e285ac_218a40.jpg,Brown blight,fungicide,4.0,0.8978,0.101133
+u0_20211227_164910_jpg_rf_9cf75466b368ade9c2381f4824d29d74_d79edf.jpg,Brown blight,fungicide,4.0,0.9077,0.099991
+u1_20211225_225839_jpg_rf_85969ce03fb5fd379f221b0ce0f4c67f_cab73e.jpg,Brown blight,fungicide,4.0,0.8976,0.099174
+u1_UNADJUSTEDNONRAW_thumb_181_jpg_rf_a1642f3d92a1a75091516f9abe399156_1bd4f6.jpg,Brown blight,fungicide,4.0,0.9028,0.098784
+u0_20211225_233634_jpg_rf_b03e123a482aa352aa83e808bc040f7e_897e52.jpg,Brown blight,fungicide,4.0,0.8978,0.098709
+u1_20211227_155707_jpg_rf_6765c79ab5f9a7549beda4fa2276fa1b_f052a4.jpg,Brown blight,fungicide,4.0,0.9082,0.097713
+u1_20211227_161727_jpg_rf_029b6b0fdaf87a13ddae393e99a0e1e7_c45e4c.jpg,Brown blight,fungicide,4.0,0.9027,0.097439
+u1_20211227_160451_jpg_rf_5991e805c42a9e975119c925167ff024_8d852c.jpg,Brown blight,fungicide,4.0,0.9101,0.097348
+u1_20211227_155948_jpg_rf_8438d3915f1e66d5135d9d51d7c3e258_4b2146.jpg,Brown blight,fungicide,4.0,0.9046,0.095656

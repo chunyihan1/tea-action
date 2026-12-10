@@ -47,3 +47,25 @@ labels.cache
 # 测试输出留痕（测试脚本本身照常提交）
 bat_run.txt
 *_out.txt
+
+# ---------------------------------------------------------------- 科研产物体积控制
+# 只提交"指标与表格"，不提交权重复本、曲线图堆栈、hardlink 图片目录。
+# 重新生成方式见 docs/TRAINING.md。
+research_out/runs_figshare/
+research_out/open_set_figshare/
+research_out/open_set/
+research_out/logs/
+research_out/val_backup/
+research_out/backup_run/
+research_out/audit_backup/
+
+# 模型权重：tea_yolo.pt（6 MB，演示链路必需）入库，其余大权重不入库
+data/models/*.pt
+!data/models/tea_yolo.pt
+
+# Ultralytics 默认输出目录与根目录自动下载的预训练权重
+runs/
+/*.pt
+
+# 临时调试脚本
+tmp_*.py
